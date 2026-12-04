@@ -1,0 +1,49 @@
+<!DOCTYPE html><html lang="hi" class="no-js"><head>
+  <!--@include hi-head-->
+  <title>मेरी प्रोफाइल | InvenLogic</title>
+  <meta name="description" content="आपका InvenLogic खाता।">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://invenlogic.com/dashboard/profile">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="dashboard" data-tab="profile" data-portal="" id="top">
+  <!--@include hi-sprite-->
+  <div class="dash-gate" id="dashboard-gate"><div class="spinner" aria-hidden="true"></div><p class="muted">एक्सेस जांची जा रही है…</p></div>
+  <div class="dash-layout" id="dashboard-app" hidden="">
+    <!--@include hi-dash-nav-->
+    <main id="main" class="dash-main">
+
+      <header class="dash-head"><div><span class="eyebrow">खाता</span><h1 class="display display-md">मेरी प्रोफाइल</h1></div></header>
+      <div class="dash-grid">
+        <section class="card">
+          <div class="photo-row">
+            <span class="avatar xl" data-avatar="">?</span>
+            <div>
+              <label class="btn btn-ghost btn-sm" for="pf-photo-input"><svg><use href="#i-upload"></use></svg>फ़ोटो अपलोड करें</label>
+              <input id="pf-photo-input" type="file" accept="image/jpeg,image/png,image/webp" hidden="">
+              <p class="tiny subtle" style="margin-top:8px">JPEG, PNG या WebP, 5 MB तक।</p>
+              <p class="form-status" id="photo-status" hidden=""></p>
+            </div>
+          </div>
+          <form id="profile-form" class="stack" style="margin-top:18px">
+            <div class="field"><label for="pf-name">पूरा नाम</label><input class="input" id="pf-name" autocomplete="name"></div>
+            <div class="field"><label for="pf-mobile">मोबाइल</label><input class="input" id="pf-mobile" type="tel" autocomplete="tel"></div>
+            <div class="field"><label for="pf-state">राज्य</label><input class="input" id="pf-state" autocomplete="address-level1"></div>
+            <div class="row"><button class="btn btn-primary btn-sm" type="submit">बदलाव सेव करें</button><p class="form-status" id="profile-save-status" hidden=""></p></div>
+          </form>
+        </section>
+        <section class="card">
+          <h2 class="display-sm">खाते का विवरण</h2>
+          <dl class="kv">
+            <dt>ईमेल</dt><dd id="ad-email">—</dd>
+            <dt>रोल</dt><dd id="ad-role">—</dd>
+            <dt>सदस्य कब से</dt><dd id="ad-created">—</dd>
+            <dt>आख़िरी लॉग इन</dt><dd id="ad-last-login">—</dd>
+          </dl>
+        </section>
+      </div>
+    </main>
+  </div>
+
+
+</body></html>

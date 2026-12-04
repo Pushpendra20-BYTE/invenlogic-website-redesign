@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Notifications | InvenLogic</title>
+  <meta name="description" content="Your InvenLogic account.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://invenlogic.com/en/dashboard/notifications">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="dashboard" data-tab="notifications" data-portal id="top">
+  <!--@include sprite-->
+  <div class="dash-gate" id="dashboard-gate"><div class="spinner" aria-hidden="true"></div><p class="muted">Checking access…</p></div>
+  <div class="dash-layout" id="dashboard-app" hidden>
+    <!--@include dash-nav-->
+    <main id="main" class="dash-main">
+
+      <header class="dash-head"><div><span class="eyebrow">Account</span><h1 class="display display-md">Notifications</h1></div></header>
+      <section class="card">
+        <div id="notifications-skeleton"><div class="spinner sm" aria-hidden="true"></div></div>
+        <div id="notifications-list" hidden></div>
+        <div id="notifications-empty" class="empty-roles" hidden style="border:0">
+          <div class="icon-box"><svg style="width:26px;height:26px"><use href="#i-bell"/></svg></div>
+          <h2 class="display-sm">No notifications yet</h2>
+          <p class="muted" style="margin-top:6px">Expiry alerts, low-stock warnings, and account updates will show up here.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

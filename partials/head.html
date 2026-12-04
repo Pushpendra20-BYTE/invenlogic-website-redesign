@@ -1,0 +1,28 @@
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="il-base" content="">
+<meta name="il-ext" content=".html">
+<link rel="icon" type="image/png" href="/brand/logo-mark.png">
+<link rel="apple-touch-icon" href="/brand/logo-mark.png">
+<link rel="preload" href="/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:site_name" content="InvenLogic">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://invenlogic.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="InvenLogic — Know your stock before customers ask">
+<meta name="twitter:image" content="https://invenlogic.com/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<script>
+  (function () {
+    var d = document.documentElement;
+    d.classList.remove('no-js'); d.classList.add('js');
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) d.classList.add('reduced', 'intro-done');
+    try { if (sessionStorage.getItem('il-intro')) d.classList.add('intro-done', 'intro-skip'); } catch (e) {}
+    // Intro curtain only on desktop: phones get content immediately
+    if (window.innerWidth < 900) d.classList.add('intro-done');
+    // Fail-safe: never leave content hidden if the bundle is slow/blocked
+    setTimeout(function () { if (!d.classList.contains('app-ready')) d.classList.add('reduced', 'intro-done'); }, 2500);
+  })();
+</script>

@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Log in | InvenLogic</title>
+  <meta name="description" content="Log in to your InvenLogic account.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://invenlogic.com/en/login">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="login" data-portal id="top">
+  <!--@include sprite-->
+  <main id="main" class="auth-wrap">
+    <!--@include auth-side-->
+    <section class="auth-main">
+      <div class="auth-top"><a class="link-arrow" href="/index.html"><svg style="transform:rotate(180deg)"><use href="#i-arrow"/></svg>Home</a><a class="lang-pill nav-login" href="/hi/login.html" data-lang-switch hreflang="hi" lang="hi">हिंदी</a></div>
+      <form class="auth-card" id="login-form" novalidate data-hero-in>
+        <h1 class="display display-md">Welcome back</h1>
+        <p class="muted">Log in to your InvenLogic account.</p>
+        <div class="field"><label for="li-email">Email</label><input class="input" id="li-email" type="email" autocomplete="email" required></div>
+        <div class="field">
+          <label for="li-password">Password</label>
+          <div class="pw-wrap"><input class="input" id="li-password" type="password" autocomplete="current-password" required><button class="pw-toggle" type="button" data-pw-toggle aria-label="Show password"><svg><use href="#i-shield"/></svg></button></div>
+        </div>
+        <div class="row" style="justify-content:space-between">
+          <label class="consent"><input type="checkbox" id="li-remember" checked><span>Remember me</span></label>
+          <a class="link-arrow" href="/forgot-password.html">Forgot password?</a>
+        </div>
+        <p class="form-status" id="login-status" role="status" hidden></p>
+        <button class="btn btn-primary btn-lg" type="submit" style="width:100%"><span class="btn-label"><span>Log in</span><span>Log in</span></span><svg class="arrow"><use href="#i-arrow"/></svg></button>
+        <p class="muted small" style="text-align:center">New to InvenLogic? <a class="link-arrow" style="display:inline-flex" href="/signup.html">Create an account</a></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

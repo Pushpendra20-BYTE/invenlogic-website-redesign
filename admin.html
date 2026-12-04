@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Dashboard · Admin | InvenLogic</title>
+  <meta name="robots" content="noindex, nofollow">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="admin" data-section="leads" data-admin id="top">
+  <!--@include sprite-->
+  <div class="dash-gate" id="admin-gate"><div class="spinner" aria-hidden="true"></div><p class="muted">Checking access…</p></div>
+  <div class="dash-layout admin-layout" id="admin-app" hidden>
+    
+<aside class="dash-side admin-side">
+  <a class="brand" href="/index.html"><img src="/brand/logo-mark.png" alt="" width="30" height="30"><span>Inven<b>Logic</b></span></a>
+  <span class="badge-live" style="align-self:flex-start">Admin</span>
+  <nav class="dash-nav admin-nav" aria-label="Admin">
+    <a href="/admin.html" data-section="leads"><svg><use href="#i-chart"/></svg>Dashboard</a>
+    <a href="/admin/visitor-intelligence.html" data-section="visitors"><svg><use href="#i-globe"/></svg>Visitor Intelligence</a>
+    <a href="/admin/users.html" data-section="users"><svg><use href="#i-users"/></svg>Users</a>
+    <a href="/admin/careers.html" data-section="careers" data-roles="owner,admin,hr" hidden><svg><use href="#i-rocket"/></svg>Careers</a>
+    <a href="/admin/careers/jobs.html" data-section="jobs" data-roles="owner,admin,hr" hidden class="sub"><svg><use href="#i-file"/></svg>Jobs</a>
+    <a href="/admin/careers/applications.html" data-section="applications" data-roles="owner,admin,hr" hidden class="sub"><svg><use href="#i-users"/></svg>Applications</a>
+    <a href="/admin/settings.html" data-section="settings" data-roles="owner" hidden><svg><use href="#i-settings"/></svg>Settings</a>
+  </nav>
+  <div class="dash-side-foot" style="flex-direction:column;align-items:stretch">
+    <small class="subtle" id="admin-user-email">—</small>
+    <button class="btn btn-ghost btn-sm" type="button" id="admin-logout">Log out</button>
+  </div>
+</aside>
+    <main id="main" class="dash-main">
+      <header class="dash-head">
+        <div><span class="eyebrow">Admin</span><h1 class="display display-md">Dashboard</h1></div>
+        <div class="notif-wrap" id="admin-notif-wrap">
+          <button class="icon-btn" type="button" id="admin-notif-trigger" aria-label="Notifications"><svg><use href="#i-bell"/></svg><i class="dot" id="admin-notif-dot" hidden></i></button>
+          <div class="notif-menu" id="admin-notif-list"></div>
+        </div>
+      </header>
+      <div class="empty-roles" id="admin-denied" hidden><h2 class="display-sm">You don't have access to this section.</h2></div>
+
+      <p class="muted">"Are You Interested?" lead pipeline — live from Firestore.</p>
+      <div class="stat-grid"><div class="card stat-card"><b data-kpi="total">0</b><span>Total Leads</span></div><div class="card stat-card"><b data-kpi="new">0</b><span>New Leads</span></div><div class="card stat-card"><b data-kpi="contacted">0</b><span>Contacted Leads</span></div><div class="card stat-card"><b data-kpi="converted">0</b><span>Converted Leads</span></div><div class="card stat-card"><b data-kpi="today">0</b><span>Today's Leads</span></div><div class="card stat-card"><b data-kpi="thisMonth">0</b><span>This Month's Leads</span></div></div>
+      <section class="card toolbar">
+        <input class="input" id="lead-search" type="search" placeholder="Search name, company, phone or email…" aria-label="Search leads">
+        <select class="select" id="filter-category" aria-label="Category"><option value="">Category</option><option>Business / ERP Enquiry</option><option>Software Registration</option><option>Partnership</option><option>Marketing</option><option>Hiring / Careers</option><option>Support</option><option>General Enquiry</option></select>
+        <select class="select" id="filter-business-type" aria-label="Business type"><option value="">Business type</option><option>Retail Store</option><option>Wholesale / Distribution</option><option>Manufacturing</option><option>Pharmacy</option><option>Automobile</option><option>Service Business</option><option>Other</option></select>
+        <select class="select" id="filter-industry" aria-label="Industry"><option value="">Industry</option><option>Retail Store</option><option>Wholesale / Distribution</option><option>Manufacturing</option><option>Pharmacy</option><option>Automobile</option><option>Service Business</option><option>Other</option></select>
+        <select class="select" id="filter-state" aria-label="State"><option value="">State</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option><option>Andaman and Nicobar Islands</option><option>Chandigarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Jammu and Kashmir</option><option>Ladakh</option><option>Lakshadweep</option><option>Puducherry</option></select>
+        <select class="select" id="filter-outlets" aria-label="Outlets"><option value="">Outlets</option><option>1</option><option>2–5</option><option>6–10</option><option>10+</option></select>
+        <select class="select" id="filter-date" aria-label="Date"><option value="all">All time</option><option value="today">Today</option><option value="yesterday">Yesterday</option><option value="7d">Last 7 days</option><option value="30d">Last 30 days</option><option value="custom">Custom range…</option></select>
+        <select class="select" id="filter-status" aria-label="Status"><option value="">Status</option><option value="new">New</option><option value="contacted">Contacted</option><option value="interested">Interested</option><option value="demo_scheduled">Demo Scheduled</option><option value="proposal_sent">Proposal Sent</option><option value="negotiation">Negotiation</option><option value="won">Converted</option><option value="lost">Lost</option></select>
+        <select class="select" id="sort-by" aria-label="Sort"><option value="newest">Newest</option><option value="oldest">Oldest</option></select>
+        <div class="row" id="custom-date-range" hidden><label class="small">From <input class="input" type="date" id="filter-date-from"></label><label class="small">To <input class="input" type="date" id="filter-date-to"></label></div>
+        <div class="row" style="margin-left:auto">
+          <button class="btn btn-ghost btn-sm" type="button" id="reset-filters">Reset</button>
+          <button class="btn btn-ghost btn-sm" type="button" id="export-csv"><svg><use href="#i-upload"/></svg>Export</button>
+          <button class="btn btn-primary btn-sm" type="button" id="add-lead"><svg><use href="#i-plus"/></svg>Add Lead</button>
+        </div>
+      </section>
+      <div class="card bulk-bar" id="bulk-bar" hidden>
+        <b id="bulk-count">0 selected</b>
+        <select class="select sm" id="bulk-status" aria-label="Set status"><option value="">Set status…</option><option value="new">New</option><option value="contacted">Contacted</option><option value="interested">Interested</option><option value="demo_scheduled">Demo Scheduled</option><option value="proposal_sent">Proposal Sent</option><option value="negotiation">Negotiation</option><option value="won">Converted</option><option value="lost">Lost</option></select>
+        <input class="input sm" id="bulk-assign" placeholder="Assign to…" list="exec-list"><button class="btn btn-ghost btn-sm" type="button" id="bulk-assign-btn">Assign</button>
+        <button class="btn btn-ghost btn-sm danger" type="button" id="bulk-delete">Delete</button>
+      </div>
+      <section class="card table-card">
+        <div id="lead-skeleton"><div class="spinner sm"></div></div>
+        <div class="table-wrap"><table class="table admin-table" id="lead-table" hidden>
+          <thead><tr><th><input type="checkbox" id="select-all" aria-label="Select all"></th><th class="sortable" data-sort="createdAt">Date</th><th class="sortable" data-sort="fullName">Name</th><th class="sortable" data-sort="companyName">Company</th><th>Category</th><th>Phone</th><th>Email</th><th>Business type</th><th>Outlets</th><th class="sortable" data-sort="state">State</th><th>City</th><th>Source</th><th class="sortable" data-sort="status">Status</th><th>Assigned to</th><th></th></tr></thead>
+          <tbody id="lead-table-body"></tbody>
+        </table></div>
+        <p class="muted" id="lead-empty" hidden style="padding:24px;text-align:center">No leads match your filters.</p>
+        <div class="table-foot"><span class="small subtle" id="pagination-summary"></span><div class="row"><label class="small">Rows per page <select class="select sm" id="rows-per-page"><option>25</option><option>50</option><option>100</option></select></label><button class="btn btn-ghost btn-sm" type="button" id="page-prev">‹</button><span class="small" id="page-indicator"></span><button class="btn btn-ghost btn-sm" type="button" id="page-next">›</button><button class="btn btn-ghost btn-sm" type="button" id="load-more" hidden>Load more</button></div></div>
+      </section>
+      <datalist id="exec-list"></datalist>
+    </main>
+  </div>
+
+  <div class="overlay drawer-overlay" id="lead-drawer" role="dialog" aria-modal="true" aria-label="Lead details">
+    <div class="drawer"><button class="icon-btn drawer-close" type="button" data-close="lead-drawer" aria-label="Close"><svg><use href="#i-plus"/></svg></button><div id="drawer-content" class="drawer-body"></div></div>
+  </div>
+  <div class="overlay modal-overlay" id="add-lead-modal" role="dialog" aria-modal="true" aria-label="Add lead">
+    <form class="modal card" id="add-lead-form">
+      <div class="row" style="justify-content:space-between"><h2 class="display-sm">Add lead</h2><button class="icon-btn" type="button" data-close="add-lead-modal" aria-label="Close"><svg style="transform:rotate(45deg)"><use href="#i-plus"/></svg></button></div>
+      <div class="form-grid">
+        <div class="field"><label for="al-fullName">Full name *</label><input class="input" id="al-fullName" required></div>
+        <div class="field"><label for="al-companyName">Company name *</label><input class="input" id="al-companyName" required></div>
+        <div class="field"><label for="al-phone">Mobile *</label><input class="input" id="al-phone" required></div>
+        <div class="field"><label for="al-email">Email</label><input class="input" id="al-email" type="email"></div>
+        <div class="field"><label for="al-category">Category</label><select class="select" id="al-category"><option value="">Select…</option><option>Business / ERP Enquiry</option><option>Software Registration</option><option>Partnership</option><option>Marketing</option><option>Hiring / Careers</option><option>Support</option><option>General Enquiry</option></select></div>
+        <div class="field"><label for="al-businessType">Business type</label><select class="select" id="al-businessType"><option value="">Select…</option><option>Retail Store</option><option>Wholesale / Distribution</option><option>Manufacturing</option><option>Pharmacy</option><option>Automobile</option><option>Service Business</option><option>Other</option></select></div>
+        <div class="field"><label for="al-numberOfOutlets">Outlets</label><select class="select" id="al-numberOfOutlets"><option>1</option><option>2–5</option><option>6–10</option><option>10+</option></select></div>
+        <div class="field"><label for="al-state">State</label><select class="select" id="al-state"><option value="">Select…</option><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option><option>Andaman and Nicobar Islands</option><option>Chandigarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Jammu and Kashmir</option><option>Ladakh</option><option>Lakshadweep</option><option>Puducherry</option></select></div>
+        <div class="field"><label for="al-city">City</label><input class="input" id="al-city"></div>
+        <div class="field full"><label for="al-message">Message</label><textarea class="textarea" id="al-message" rows="2"></textarea></div>
+      </div>
+      <div class="row" style="justify-content:flex-end"><button class="btn btn-ghost btn-sm" type="button" data-close="add-lead-modal">Cancel</button><button class="btn btn-primary btn-sm" type="submit">Add lead</button></div>
+    </form>
+  </div>
+</body>
+</html>

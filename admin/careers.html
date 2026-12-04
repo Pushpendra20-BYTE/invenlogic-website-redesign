@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Careers · Admin | InvenLogic</title>
+  <meta name="robots" content="noindex, nofollow">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="admin" data-section="careers" data-admin id="top">
+  <!--@include sprite-->
+  <div class="dash-gate" id="admin-gate"><div class="spinner" aria-hidden="true"></div><p class="muted">Checking access…</p></div>
+  <div class="dash-layout admin-layout" id="admin-app" hidden>
+    
+<aside class="dash-side admin-side">
+  <a class="brand" href="/index.html"><img src="/brand/logo-mark.png" alt="" width="30" height="30"><span>Inven<b>Logic</b></span></a>
+  <span class="badge-live" style="align-self:flex-start">Admin</span>
+  <nav class="dash-nav admin-nav" aria-label="Admin">
+    <a href="/admin.html" data-section="leads"><svg><use href="#i-chart"/></svg>Dashboard</a>
+    <a href="/admin/visitor-intelligence.html" data-section="visitors"><svg><use href="#i-globe"/></svg>Visitor Intelligence</a>
+    <a href="/admin/users.html" data-section="users"><svg><use href="#i-users"/></svg>Users</a>
+    <a href="/admin/careers.html" data-section="careers" data-roles="owner,admin,hr" hidden><svg><use href="#i-rocket"/></svg>Careers</a>
+    <a href="/admin/careers/jobs.html" data-section="jobs" data-roles="owner,admin,hr" hidden class="sub"><svg><use href="#i-file"/></svg>Jobs</a>
+    <a href="/admin/careers/applications.html" data-section="applications" data-roles="owner,admin,hr" hidden class="sub"><svg><use href="#i-users"/></svg>Applications</a>
+    <a href="/admin/settings.html" data-section="settings" data-roles="owner" hidden><svg><use href="#i-settings"/></svg>Settings</a>
+  </nav>
+  <div class="dash-side-foot" style="flex-direction:column;align-items:stretch">
+    <small class="subtle" id="admin-user-email">—</small>
+    <button class="btn btn-ghost btn-sm" type="button" id="admin-logout">Log out</button>
+  </div>
+</aside>
+    <main id="main" class="dash-main">
+      <header class="dash-head">
+        <div><span class="eyebrow">Admin</span><h1 class="display display-md">Careers</h1></div>
+        <div class="notif-wrap" id="admin-notif-wrap">
+          <button class="icon-btn" type="button" id="admin-notif-trigger" aria-label="Notifications"><svg><use href="#i-bell"/></svg><i class="dot" id="admin-notif-dot" hidden></i></button>
+          <div class="notif-menu" id="admin-notif-list"></div>
+        </div>
+      </header>
+      <div class="empty-roles" id="admin-denied" hidden><h2 class="display-sm">You don't have access to this section.</h2></div>
+
+      <div class="stat-grid"><div class="card stat-card"><b data-ckpi="openJobs">0</b><span>Open Jobs</span></div><div class="card stat-card"><b data-ckpi="totalApplications">0</b><span>Applications</span></div><div class="card stat-card"><b data-ckpi="todayApplications">0</b><span>Today's Applications</span></div><div class="card stat-card"><b data-ckpi="interviews">0</b><span>Interviews</span></div><div class="card stat-card"><b data-ckpi="rejected">0</b><span>Rejected</span></div><div class="card stat-card"><b data-ckpi="hired">0</b><span>Hired</span></div></div>
+      <div class="grid grid-2">
+        <a class="card spotlight dash-link" href="/admin/careers/jobs.html"><span class="icon-box sm"><svg><use href="#i-file"/></svg></span><b>Manage Jobs →</b><small>Create, edit, duplicate, archive and delete openings.</small></a>
+        <a class="card spotlight dash-link" href="/admin/careers/applications.html"><span class="icon-box sm"><svg><use href="#i-users"/></svg></span><b>Manage Applications →</b><small>Review candidates, move stages, rate and add notes.</small></a>
+      </div>
+    </main>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Features — Inventory, GST Billing, Purchase, Accounting & AI | InvenLogic</title>
+  <meta name="description" content="Ten business modules in one system: inventory, billing, GST e-invoicing, purchase, accounting, reports, AI catalog, security, bulk import and offline-first mobile POS.">
+  <link rel="canonical" href="https://invenlogic.com/features">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="features" id="top">
+  <!--@include sprite-->
+  <!--@include header-->
+  <main id="main">
+    <section class="page-hero center noise">
+      <div class="grid-bg"></div>
+      <div class="orb orb-blue" style="width:700px;height:700px;left:50%;top:-300px;translate:-50% 0"></div>
+      <div class="container">
+        <span class="eyebrow" data-hero-in>Ten business modules</span>
+        <h1 class="display display-xl" data-split>Everything a shop runs on, <span class="accent">in one system</span></h1>
+        <p class="lead" data-hero-in>Ten business modules that talk to each other — so a counter sale updates your stock, your books and your GST filing at once.</p>
+        <div class="row" data-hero-in>
+          <a class="btn btn-primary btn-lg" href="/contact.html" data-magnetic><span class="btn-label"><span>Request a Demo</span><span>Request a Demo</span></span><svg class="arrow"><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost btn-lg" href="/pricing.html">See pricing</a>
+        </div>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="Modules" data-subnav>
+      <div class="subnav-inner">
+        <a href="#inventory">Inventory</a><a href="#billing">Billing</a><a href="#gst">GST</a><a href="#purchase">Purchase</a><a href="#accounting">Accounting</a><a href="#reports">Reports</a><a href="#customers">Customers</a><a href="#ai">AI</a><a href="#security">Security</a><a href="#mobile">Mobile POS</a><a href="#onboarding">Import</a><a href="#roadmap">Roadmap</a>
+      </div>
+    </nav>
+
+    <div class="container">
+      <!-- Inventory -->
+      <section class="module" id="inventory">
+        <div>
+          <span class="eyebrow" data-reveal>Inventory</span>
+          <h2 class="display display-md" data-split>Inventory &amp; stock control</h2>
+          <p class="lead" data-reveal>Know exactly what is on every shelf, in every outlet — and what is about to expire — without walking the aisles.</p>
+          <ul class="check-list" data-stagger>
+            <li>Multi-warehouse stock levels with transfers and adjustments</li>
+            <li>Batch and serial number tracking on every movement</li>
+            <li>Expiry alerts at 30, 60 and 90 days before stock goes bad</li>
+            <li>FIFO stock movements: inbound, outbound, transfers</li>
+            <li>Cycle counts with automatic variance detection</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/inventory.html">Explore Inventory Management <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>Stock · All locations</span><span class="pill blue">3 godowns</span></div>
+            <div class="mock-row"><span>Basmati Rice 5kg · Batch B-221</span><b>412 bags</b></div>
+            <div class="mock-row"><span>Paracetamol 500mg · Batch PX-09</span><span class="pill red">8 left</span></div>
+            <div class="mock-row"><span>Fruit juice 1L · Exp 30d</span><span class="pill warn">Expiring</span></div>
+            <div class="mock-row"><span>Transfer: Godown A → Outlet 2</span><span class="pill">In transit</span></div>
+            <div class="mock-row"><span>Cycle count variance</span><b style="color:var(--saffron)">−2 units</b></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Billing -->
+      <section class="module" id="billing">
+        <div>
+          <span class="eyebrow" data-reveal>Billing &amp; Sales</span>
+          <h2 class="display display-md" data-split>Billing, challans &amp; sales</h2>
+          <p class="lead" data-reveal>From counter sale to GST invoice in one flow — with delivery challans, returns and credit notes handled properly.</p>
+          <ul class="check-list" data-stagger>
+            <li>Counter-sales POS with payment mode tracking</li>
+            <li>GST invoices with automatic tax calculation and e-signature</li>
+            <li>Delivery challans and return challans in GST format</li>
+            <li>Credit notes and returns processing</li>
+            <li>Vehicle assignment on deliveries, with a vehicle master</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/gst-billing.html">Explore Sales &amp; Billing <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>INV-2041 · Sharma Stores</span><span class="pill">IRN ✓</span></div>
+            <div class="mock-row"><span>Basmati Rice 5kg × 2</span><b>₹1,240</b></div>
+            <div class="mock-row"><span>Whey protein 1kg</span><b>₹2,180</b></div>
+            <div class="mock-row"><span>CGST 6% + SGST 6%</span><b>₹410</b></div>
+            <div class="mock-row"><span>Payment</span><span class="pill blue">UPI</span></div>
+            <div class="mock-total"><span>Total</span><span>₹3,830</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- GST -->
+      <section class="module" id="gst">
+        <div>
+          <span class="eyebrow" data-reveal>GST &amp; e-Invoicing</span>
+          <h2 class="display display-md" data-split>GST &amp; e-invoicing</h2>
+          <p class="lead" data-reveal>E-invoices with IRN at billing time, and month-end exports your CA will actually thank you for.</p>
+          <ul class="check-list" data-stagger>
+            <li>Automated e-invoice (IRN) generation via IRP partners, with cancellation and retry</li>
+            <li>GSTR-1 and GSTR-3B filing exports</li>
+            <li>HSN/GST code mapping on every product</li>
+            <li>State-wise place-of-supply and CGST/SGST/IGST determination</li>
+            <li>Regular, composition and deemed-exporter registration types</li>
+            <li>Reverse charge and input tax credit (ITC) tracking</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/gst-billing.html">Explore GST Billing &amp; e-Invoicing <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>GST returns · July</span><span class="pill warn">Due in 4 days</span></div>
+            <div class="mock-row"><span>GSTR-1</span><span class="pill">Export ready</span></div>
+            <div class="mock-row"><span>GSTR-3B</span><span class="pill">Export ready</span></div>
+            <div class="mock-row"><span>e-Invoices (IRN)</span><b>312 generated</b></div>
+            <div class="mock-row"><span>Inter-state (IGST)</span><b>₹62,400</b></div>
+            <div class="mock-row"><span>ITC available</span><b>₹48,210</b></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Purchase -->
+      <section class="module" id="purchase">
+        <div>
+          <span class="eyebrow" data-reveal>Purchasing &amp; Suppliers</span>
+          <h2 class="display display-md" data-split>Purchasing &amp; suppliers</h2>
+          <p class="lead" data-reveal>A clean purchase trail from PO to goods receipt to vendor payment — with approvals where you want them.</p>
+          <ul class="check-list" data-stagger>
+            <li>Purchase orders with multi-step approval workflows</li>
+            <li>Goods receipt notes (GRN) with stock reconciliation</li>
+            <li>Vendor invoices and payment tracking</li>
+            <li>Supplier master with GST, PAN, IFSC and banking validation</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/purchase.html">Explore Purchase Management <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>PO-0187 · Patel Traders</span><span class="pill blue">In progress</span></div>
+            <div class="flow" style="margin:14px 0 18px"><span class="node on">PO</span><span class="arr">→</span><span class="node on">Approve</span><span class="arr">→</span><span class="node on">GRN</span><span class="arr">→</span><span class="node">Invoice</span><span class="arr">→</span><span class="node">Paid</span></div>
+            <div class="mock-row"><span>Supplier GSTIN</span><b>24ABCDE1234F1Z5 ✓</b></div>
+            <div class="mock-row"><span>Items received</span><b>48 / 50</b></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Accounting -->
+      <section class="module" id="accounting">
+        <div>
+          <span class="eyebrow" data-reveal>Accounting</span>
+          <h2 class="display display-md" data-split>Accounting &amp; ledgers</h2>
+          <p class="lead" data-reveal>Double-entry accounting connected to your invoices and GST — not a separate tool to reconcile against.</p>
+          <ul class="check-list" data-stagger>
+            <li>Double-entry ledgers with ledger groups and cost centers</li>
+            <li>Opening balances, credit limits and TDS configuration</li>
+            <li>Trial balance, P&amp;L and balance sheet reports</li>
+            <li>Every invoice and purchase posts through automatically</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/accounting.html">Explore Accounting <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>Profit &amp; loss · This month</span><span class="pill">▲ 14%</span></div>
+            <div class="mock-row"><span>Revenue</span><b>₹8,42,300</b></div>
+            <div class="mock-row"><span>Cost of goods sold</span><b>₹5,10,900</b></div>
+            <div class="mock-row"><span>Expenses</span><b>₹96,400</b></div>
+            <div class="mock-total"><span>Net profit</span><span style="color:var(--green-300)">₹2,35,000</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Reports -->
+      <section class="module" id="reports">
+        <div>
+          <span class="eyebrow" data-reveal>Reports &amp; Dashboard</span>
+          <h2 class="display display-md" data-split>Reports &amp; dashboards</h2>
+          <p class="lead" data-reveal>The numbers an owner checks daily, ready before you ask.</p>
+          <ul class="check-list" data-stagger>
+            <li>Daily sales summaries and top products by sales</li>
+            <li>Expiry pipeline and stock value reports</li>
+            <li>Supplier performance and outstanding receivables</li>
+            <li>Dashboard KPIs across outlets</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/reports.html">Explore Reports <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>Daily sales · last 10 days</span><span class="pill">▲ 18%</span></div>
+            <div class="bars" data-bars><i style="height:40%"></i><i style="height:55%"></i><i style="height:48%"></i><i style="height:70%"></i><i style="height:62%"></i><i style="height:80%"></i><i style="height:74%"></i><i style="height:88%"></i><i style="height:82%"></i><i style="height:96%"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Customers -->
+      <section class="module" id="customers">
+        <div>
+          <span class="eyebrow" data-reveal>Customers &amp; Credit</span>
+          <h2 class="display display-md" data-split>Customers &amp; credit</h2>
+          <p class="lead" data-reveal>Customer records built for Indian retail — GST details, credit limits and pharmacy-specific fields included.</p>
+          <ul class="check-list" data-stagger>
+            <li>Customer master with GSTIN, PAN and banking details</li>
+            <li>Credit limits and payment terms per customer</li>
+            <li>Retail, wholesale and pharmacy segments</li>
+            <li>Doctor name and prescription fields for pharmacies</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/sales.html">Explore Sales &amp; customers <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>City Supermart</span><span class="pill blue">Wholesale</span></div>
+            <div class="mock-row"><span>Credit limit</span><b>₹2,00,000</b></div>
+            <div class="mock-row"><span>Outstanding</span><b>₹1,42,800</b></div>
+            <div class="mock-row"><span>Payment terms</span><b>30 days</b></div>
+            <div class="mock-row"><span>Credit used</span><span class="pill warn">71%</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- AI -->
+      <section class="module" id="ai">
+        <div>
+          <span class="eyebrow" data-reveal>AI &amp; Alerts</span>
+          <h2 class="display display-md" data-split>AI &amp; alerts</h2>
+          <p class="lead" data-reveal>AI that quietly keeps your catalog clean — and alerts that reach you before losses do.</p>
+          <ul class="check-list" data-stagger>
+            <li>AI catalog classification: new products auto-categorised with HSN and attribute suggestions (powered by Claude)</li>
+            <li>Human in the loop: every suggestion has a confidence score and a review queue — AI never edits your books alone</li>
+            <li>AI cost controls: per-tenant budgets and usage tracking built in</li>
+            <li>Email alerts for expiring batches, low stock and pending documents</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/ai.html">Explore AI &amp; Smart Alerts <svg><use href="#i-arrow"/></svg></a>
+          <p class="small" style="margin-top:20px;color:var(--saffron)">Coming soon: conversational reports (ask questions in plain language) · photo-to-products import · WhatsApp alert delivery and daily digest · demand forecasting with reorder suggestions.</p>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>AI review queue</span><span class="pill blue">4 pending</span></div>
+            <div style="color:#fff;font-weight:600">Basmati Rice 5kg Premium</div>
+            <div class="mock-row"><span>Category</span><b>Grocery · Rice</b></div>
+            <div class="mock-row"><span>HSN code</span><b>1006</b></div>
+            <div class="mock-row"><span>Confidence</span><b style="color:var(--green-300)">92%</b></div>
+            <div class="row" style="margin-top:12px"><span class="btn btn-sm" style="background:var(--green-500);color:#04140d;flex:1">Approve</span><span class="btn btn-sm btn-ghost" style="flex:1">Edit</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Security -->
+      <section class="module" id="security">
+        <div>
+          <span class="eyebrow" data-reveal>Security &amp; Roles</span>
+          <h2 class="display display-md" data-split>Security, roles &amp; audit</h2>
+          <p class="lead" data-reveal>Your data stays yours — isolated at the database level, auditable end to end, and hosted in India.</p>
+          <ul class="check-list" data-stagger>
+            <li>Tenant isolation enforced with database row-level security</li>
+            <li>Owner, Cashier and Accountant roles with team invitations</li>
+            <li>Full audit trail of every document action, with timelines</li>
+            <li>DPDP Act 2023 data rights: export, correction and erasure</li>
+            <li>Hosted on Google Cloud, Mumbai region (asia-south1)</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/security.html">Explore Security <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>Team &amp; roles</span><span class="pill">GCP Mumbai</span></div>
+            <div class="role-grid">
+              <div><svg><use href="#i-shield"/></svg><b>Owner</b><span class="tiny subtle">Full access</span></div>
+              <div><svg><use href="#i-receipt"/></svg><b>Cashier</b><span class="tiny subtle">Billing only</span></div>
+              <div><svg><use href="#i-book"/></svg><b>Accountant</b><span class="tiny subtle">Books &amp; GST</span></div>
+            </div>
+            <div class="mock-row" style="margin-top:12px"><span>Audit · INV-2041 edited by Owner</span><span class="tiny subtle">2 min ago</span></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Mobile -->
+      <section class="module" id="mobile">
+        <div>
+          <span class="eyebrow" data-reveal>Mobile POS</span>
+          <h2 class="display display-md" data-split>Mobile POS for the counter</h2>
+          <p class="lead" data-reveal>A point-of-sale your counter staff will actually use — on any phone, even when the internet blips.</p>
+          <ul class="check-list" data-stagger>
+            <li>Offline-first: sales queue locally and sync when back online</li>
+            <li>Barcode scanning and fast cart entry</li>
+            <li>Receipt printing</li>
+            <li>Runs in the browser as a PWA — no app store needed</li>
+          </ul>
+          <a class="link-arrow" data-module-link style="margin-top:18px" href="/features/mobile.html">Explore Mobile POS <svg><use href="#i-arrow"/></svg></a>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock" style="max-width:300px;margin:0 auto;border-radius:30px;padding:16px">
+            <div style="width:40%;height:5px;border-radius:4px;background:rgba(255,255,255,.12);margin:0 auto 14px"></div>
+            <div class="mock-h"><span>Counter 1</span><span class="pill warn">Offline · 3 queued</span></div>
+            <div class="mock-row"><span>Green tea 250g</span><b>₹240</b></div>
+            <div class="mock-row"><span>Fruit juice 1L</span><b>₹120</b></div>
+            <div class="mock-row"><span>Baby food 400g</span><b>₹385</b></div>
+            <div class="mock-total"><span>Total</span><span>₹745</span></div>
+            <div class="pos-btn" style="margin-top:14px;padding:12px;font-size:13px">Charge ₹745 · Print receipt</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Onboarding -->
+      <section class="module" id="onboarding">
+        <div>
+          <span class="eyebrow" data-reveal>Onboarding &amp; Bulk Import</span>
+          <h2 class="display display-md" data-split>Fast onboarding &amp; bulk import</h2>
+          <p class="lead" data-reveal>Bring your whole catalog over from Excel in an afternoon — with duplicate detection that makes re-uploads safe.</p>
+          <ul class="check-list" data-stagger>
+            <li>Template-driven XLSX/CSV import for products, suppliers, customers and stock</li>
+            <li>Smart duplicate detection — re-upload safely, only changes apply</li>
+            <li>Per-row error reporting with partial-success imports</li>
+            <li>Custom fields included in imports automatically</li>
+            <li>Concierge migration for founding customers — we do it with you</li>
+          </ul>
+          <p class="small" style="margin-top:20px;color:var(--saffron)">Coming soon: photo-to-products — import SKUs from a photo of your price list.</p>
+        </div>
+        <div class="module-visual" data-reveal="scale">
+          <div class="mock">
+            <div class="mock-h"><span>products_import.xlsx</span><span class="pill">Done</span></div>
+            <div class="mock-row"><span>Rows processed</span><b>2,418</b></div>
+            <div class="mock-row"><span>Imported</span><b style="color:var(--green-300)">2,396</b></div>
+            <div class="mock-row"><span>Duplicates merged</span><b>14</b></div>
+            <div class="mock-row"><span>Rows with errors</span><span class="pill warn">8 · Download report</span></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Roadmap -->
+    <section class="section" id="roadmap">
+      <div class="container">
+        <div class="section-head center">
+          <span class="eyebrow" data-reveal>Roadmap</span>
+          <h2 class="display display-lg" data-split>Coming next</h2>
+          <p class="lead" data-reveal>Demand forecasting with reorder suggestions · auto-drafted purchase orders · anomaly detection · subscription billing · Tally &amp; Zoho Books sync · native mobile apps. We label roadmap items clearly — what you saw above is what ships today.</p>
+        </div>
+        <div class="roadmap" data-stagger>
+          <span class="rm-item"><svg><use href="#i-chart"/></svg>Demand forecasting &amp; reorder suggestions</span>
+          <span class="rm-item"><svg><use href="#i-cart"/></svg>Auto-drafted purchase orders</span>
+          <span class="rm-item"><svg><use href="#i-bell"/></svg>Anomaly detection</span>
+          <span class="rm-item"><svg><use href="#i-receipt"/></svg>Subscription billing</span>
+          <span class="rm-item"><svg><use href="#i-book"/></svg>Tally &amp; Zoho Books sync</span>
+          <span class="rm-item"><svg><use href="#i-mobile"/></svg>Native mobile apps</span>
+          <span class="rm-item"><svg><use href="#i-monitor"/></svg>Desktop app</span>
+          <span class="rm-item"><svg><use href="#i-users"/></svg>CRM</span>
+          <span class="rm-item"><svg><use href="#i-headset"/></svg>HRMS, payroll &amp; attendance</span>
+          <span class="rm-item"><svg><use href="#i-factory"/></svg>Manufacturing</span>
+          <span class="rm-item"><svg><use href="#i-truck"/></svg>Distribution &amp; fleet</span>
+          <span class="rm-item"><svg><use href="#i-branch"/></svg>Warehouse &amp; branch management</span>
+          <span class="rm-item"><svg><use href="#i-wrench"/></svg>Workshop &amp; service management</span>
+          <span class="rm-item"><svg><use href="#i-whatsapp"/></svg>WhatsApp automation</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top:0">
+      <div class="container">
+        <div class="cta-band" data-reveal="scale">
+          <div class="grid-bg"></div>
+          <h2 class="display display-lg">See every module running on your data.</h2>
+          <p>A 30-minute walkthrough in Hindi or English, using your own products.</p>
+          <div class="row">
+            <a class="btn btn-white btn-lg" href="/contact.html" data-magnetic><span class="btn-label"><span>Book your demo</span><span>Book your demo</span></span><svg class="arrow"><use href="#i-arrow"/></svg></a>
+            <a class="btn btn-ghost btn-lg" href="/pricing.html">View pricing</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <!--@include footer-->
+</body>
+</html>

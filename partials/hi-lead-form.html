@@ -1,0 +1,97 @@
+<form class="form-card" data-lead-form="" novalidate="">
+  <div class="form-body">
+    <h3 class="display">क्या आप रुचि रखते हैं?</h3>
+    <p>फ़ाउंडिंग कस्टमर्स अर्ली-एक्सेस प्राइसिंग लॉक-इन करते हैं।</p>
+    <div class="form-grid">
+      <div class="field full">
+        <label for="lf-category">आप किस बारे में संपर्क कर रहे हैं? *</label>
+        <select class="select" id="lf-category" name="category" required="">
+          <option value="">चुनें…</option>
+          <option>बिज़नेस / ERP पूछताछ</option>
+          <option>सॉफ़्टवेयर रजिस्ट्रेशन</option>
+          <option>पार्टनरशिप</option>
+          <option>मार्केटिंग</option>
+          <option>हायरिंग / करियर</option>
+          <option>सहायता</option>
+          <option>सामान्य पूछताछ</option>
+        </select>
+        <span class="field-error">कृपया एक विषय चुनें।</span>
+      </div>
+      <div class="field">
+        <label for="lf-name">पूरा नाम *</label>
+        <input class="input" id="lf-name" name="fullName" autocomplete="name" placeholder="आपका नाम" required="">
+        <span class="field-error">कृपया अपना नाम लिखें।</span>
+      </div>
+      <div class="field">
+        <label for="lf-company">कंपनी का नाम *</label>
+        <input class="input" id="lf-company" name="companyName" autocomplete="organization" placeholder="बिज़नेस का नाम" required="">
+        <span class="field-error">कृपया अपनी कंपनी का नाम लिखें।</span>
+      </div>
+      <div class="field">
+        <label for="lf-phone">मोबाइल नंबर *</label>
+        <input class="input" id="lf-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-अंकों का मोबाइल" pattern="[0-9]{10}" maxlength="10" required="">
+        <span class="field-error">सही 10-अंकों का मोबाइल नंबर लिखें।</span>
+      </div>
+      <div class="field">
+        <label for="lf-email">ईमेल (वैकल्पिक)</label>
+        <input class="input" id="lf-email" name="email" type="email" autocomplete="email" placeholder="you@business.com">
+        <span class="field-error">कृपया सही ईमेल लिखें।</span>
+      </div>
+      <div class="field">
+        <label for="lf-type">व्यवसाय प्रकार / इंडस्ट्री *</label>
+        <select class="select" id="lf-type" name="businessType" required="">
+          <option value="">चुनें…</option>
+          <option>रिटेल स्टोर</option>
+          <option>होलसेल / डिस्ट्रीब्यूशन</option>
+          <option>मैन्युफ़ैक्चरिंग</option>
+          <option>फार्मेसी</option>
+          <option>ऑटोमोबाइल</option>
+          <option>सर्विस बिज़नेस</option>
+          <option>अन्य</option>
+        </select>
+        <span class="field-error">कृपया अपना बिज़नेस प्रकार चुनें।</span>
+      </div>
+      <div class="field">
+        <label for="lf-outlets">आउटलेट्स की संख्या *</label>
+        <select class="select" id="lf-outlets" name="numberOfOutlets" required="">
+          <option value="">चुनें…</option>
+          <option>1</option>
+          <option>2–5</option>
+          <option>6–10</option>
+          <option>10+</option>
+        </select>
+        <span class="field-error">कृपया आउटलेट की संख्या चुनें।</span>
+      </div>
+      <div class="field">
+        <label for="lf-state">राज्य</label>
+        <input class="input" id="lf-state" name="state" list="lf-state-list" autocomplete="off" placeholder="राज्य या केंद्र शासित प्रदेश खोजें…">
+        <datalist id="lf-state-list">
+          <option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option><option>Andaman and Nicobar Islands</option><option>Chandigarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Jammu and Kashmir</option><option>Ladakh</option><option>Lakshadweep</option><option>Puducherry</option>
+        </datalist>
+      </div>
+      <div class="field">
+        <label for="lf-city">शहर</label>
+        <input class="input" id="lf-city" name="city" autocomplete="address-level2" placeholder="जैसे इंदौर">
+      </div>
+      <div class="field full">
+        <label for="lf-msg">संदेश <span class="subtle">(वैकल्पिक)</span></label>
+        <textarea class="textarea" id="lf-msg" name="message" placeholder="अपने बिज़नेस, मौजूदा सॉफ़्टवेयर या ज़रूरत के बारे में बताएं।"></textarea>
+      </div>
+      <div class="full">
+        <button class="btn btn-primary btn-lg" type="submit" style="width:100%" data-magnetic="">
+          <span class="btn-label"><span>क्या आप रुचि रखते हैं?</span><span>क्या आप रुचि रखते हैं?</span></span><svg class="arrow"><use href="#i-arrow"></use></svg>
+        </button>
+        <p class="form-error small" data-form-error="" role="alert" style="display:none;color:var(--rose);margin-top:12px;text-align:center">कुछ गड़बड़ हुई। कृपया दोबारा कोशिश करें, या हमें WhatsApp करें।</p>
+        <p class="tiny subtle" style="margin-top:12px;text-align:center">हम 1 कार्यदिवस के भीतर जवाब देंगे।</p>
+      </div>
+    </div>
+  </div>
+  <div class="form-success" role="status">
+    <div class="icon-box"><svg style="width:30px;height:30px"><use href="#i-check"></use></svg></div>
+    <h3 class="display">धन्यवाद, <span data-success-name="">दोस्त</span>!</h3>
+    <p class="muted" style="margin-top:10px">हमें आपकी जानकारी मिल गई। InvenLogic बनाने वाले लोग 1 कार्यदिवस के भीतर आपको कॉल या ईमेल करेंगे।</p>
+    <div class="row" style="justify-content:center;margin-top:24px">
+      <a class="btn btn-ghost btn-sm" href="https://wa.me/919238107037" target="_blank" rel="noopener"><svg style="color:#25d366"><use href="#i-whatsapp"></use></svg>अभी WhatsApp पर चैट करें</a>
+    </div>
+  </div>
+</form>

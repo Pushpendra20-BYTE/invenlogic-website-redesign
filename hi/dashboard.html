@@ -1,0 +1,48 @@
+<!DOCTYPE html><html lang="hi" class="no-js"><head>
+  <!--@include hi-head-->
+  <title>ओवरव्यू | InvenLogic</title>
+  <meta name="description" content="आपका InvenLogic खाता।">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://invenlogic.com/dashboard">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="dashboard" data-tab="overview" data-portal="" id="top">
+  <!--@include hi-sprite-->
+  <div class="dash-gate" id="dashboard-gate"><div class="spinner" aria-hidden="true"></div><p class="muted">एक्सेस जांची जा रही है…</p></div>
+  <div class="dash-layout" id="dashboard-app" hidden="">
+    <!--@include hi-dash-nav-->
+    <main id="main" class="dash-main">
+
+      <header class="dash-head"><div><span class="eyebrow">ओवरव्यू</span><h1 class="display display-md">नमस्ते, <span id="dash-hello">—</span></h1></div></header>
+      <div class="dash-grid">
+        <section class="card">
+          <div class="row" style="justify-content:space-between"><h2 class="display-sm">प्रोफ़ाइल</h2><a class="link-arrow" href="/hi/dashboard/profile.html">प्रोफ़ाइल एडिट करें <svg><use href="#i-arrow"></use></svg></a></div>
+          <dl class="kv">
+            <dt>ईमेल</dt><dd id="dash-email">—</dd>
+            <dt>मोबाइल</dt><dd id="dash-mobile">—</dd>
+            <dt>राज्य</dt><dd id="dash-state">—</dd>
+            <dt>सदस्य कब से</dt><dd id="dash-member-since">—</dd>
+            <dt>आख़िरी लॉग इन</dt><dd id="dash-last-login">—</dd>
+          </dl>
+        </section>
+        <section class="card">
+          <div class="row" style="justify-content:space-between"><h2 class="display-sm">नोटिफिकेशन</h2><a class="link-arrow" href="/hi/dashboard/notifications.html">सभी देखें <svg><use href="#i-arrow"></use></svg></a></div>
+          <div id="dash-notifications-preview"><div class="spinner sm" aria-hidden="true"></div></div>
+        </section>
+      </div>
+      <div class="grid grid-4" style="margin-top:16px">
+        <a class="card spotlight dash-link" href="/hi/dashboard/company.html"><span class="icon-box sm"><svg><use href="#i-store"></use></svg></span><b>कंपनी</b><small>फाइल पर व्यवसाय का नाम</small></a>
+        <a class="card spotlight dash-link" href="/hi/dashboard/notifications.html"><span class="icon-box sm"><svg><use href="#i-bell"></use></svg></span><b>नोटिफिकेशन</b><small>आपके खाते पर भेजे गए अलर्ट</small></a>
+        <a class="card spotlight dash-link" href="/hi/dashboard/security.html"><span class="icon-box sm"><svg><use href="#i-shield"></use></svg></span><b>सिक्योरिटी</b><small>पासवर्ड और खाते की सुरक्षा</small></a>
+        <a class="card spotlight dash-link" href="/hi/dashboard/support.html"><span class="icon-box sm"><svg><use href="#i-headset"></use></svg></span><b>सहायता</b><small>InvenLogic टीम से संपर्क करें</small></a>
+      </div>
+      <section class="card soon-card" style="margin-top:16px">
+        <span class="badge-soon" style="margin:0">जल्द आ रहा है</span>
+        <h2 class="display-sm" style="margin-top:10px">और मॉड्यूल जल्द आ रहे हैं</h2>
+        <p class="muted">आपका खाता पूर्ण InvenLogic प्रोडक्ट में अपग्रेड होने पर यहां इन्वेंट्री, बिलिंग और GST टूल्स दिखाई देंगे।</p>
+      </section>
+    </main>
+  </div>
+
+
+</body></html>

@@ -1,0 +1,97 @@
+<form class="form-card" data-lead-form novalidate>
+  <div class="form-body">
+    <h3 class="display">Are You Interested?</h3>
+    <p>Founding customers lock in early-access pricing.</p>
+    <div class="form-grid">
+      <div class="field full">
+        <label for="lf-category">What are you contacting us about? <span class="req">*</span></label>
+        <select class="select" id="lf-category" name="category" required>
+          <option value="">Select…</option>
+          <option>Business / ERP Enquiry</option>
+          <option>Software Registration</option>
+          <option>Partnership</option>
+          <option>Marketing</option>
+          <option>Hiring / Careers</option>
+          <option>Support</option>
+          <option>General Enquiry</option>
+        </select>
+        <span class="field-error">Please choose a topic.</span>
+      </div>
+      <div class="field">
+        <label for="lf-name">Full name <span class="req">*</span></label>
+        <input class="input" id="lf-name" name="fullName" autocomplete="name" placeholder="Your name" required>
+        <span class="field-error">Please enter your name.</span>
+      </div>
+      <div class="field">
+        <label for="lf-company">Company name <span class="req">*</span></label>
+        <input class="input" id="lf-company" name="companyName" autocomplete="organization" placeholder="Business name" required>
+        <span class="field-error">Please enter your company name.</span>
+      </div>
+      <div class="field">
+        <label for="lf-phone">Mobile number <span class="req">*</span></label>
+        <input class="input" id="lf-phone" name="phone" type="tel" inputmode="numeric" autocomplete="tel" placeholder="10-digit mobile" pattern="[0-9]{10}" maxlength="10" required>
+        <span class="field-error">Enter a valid 10-digit mobile number.</span>
+      </div>
+      <div class="field">
+        <label for="lf-email">Email <span class="subtle">(optional)</span></label>
+        <input class="input" id="lf-email" name="email" type="email" autocomplete="email" placeholder="you@business.com">
+        <span class="field-error">Please enter a valid email.</span>
+      </div>
+      <div class="field">
+        <label for="lf-type">Business Type / Industry <span class="req">*</span></label>
+        <select class="select" id="lf-type" name="businessType" required>
+          <option value="">Select…</option>
+          <option>Retail Store</option>
+          <option>Wholesale / Distribution</option>
+          <option>Manufacturing</option>
+          <option>Pharmacy</option>
+          <option>Automobile</option>
+          <option>Service Business</option>
+          <option>Other</option>
+        </select>
+        <span class="field-error">Please choose your business type.</span>
+      </div>
+      <div class="field">
+        <label for="lf-outlets">Number of outlets <span class="req">*</span></label>
+        <select class="select" id="lf-outlets" name="numberOfOutlets" required>
+          <option value="">Select…</option>
+          <option>1</option>
+          <option>2–5</option>
+          <option>6–10</option>
+          <option>10+</option>
+        </select>
+        <span class="field-error">Please choose the number of outlets.</span>
+      </div>
+      <div class="field">
+        <label for="lf-state">State</label>
+        <input class="input" id="lf-state" name="state" list="lf-state-list" autocomplete="off" placeholder="Search for a state or UT…">
+        <datalist id="lf-state-list">
+          <option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option><option>Andaman and Nicobar Islands</option><option>Chandigarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Jammu and Kashmir</option><option>Ladakh</option><option>Lakshadweep</option><option>Puducherry</option>
+        </datalist>
+      </div>
+      <div class="field">
+        <label for="lf-city">City</label>
+        <input class="input" id="lf-city" name="city" autocomplete="address-level2" placeholder="e.g. Indore">
+      </div>
+      <div class="field full">
+        <label for="lf-msg">Message <span class="subtle">(optional)</span></label>
+        <textarea class="textarea" id="lf-msg" name="message" placeholder="Tell us about your business, current software or what you need."></textarea>
+      </div>
+      <div class="full">
+        <button class="btn btn-primary btn-lg" type="submit" style="width:100%" data-magnetic>
+          <span class="btn-label"><span>Are You Interested?</span><span>Are You Interested?</span></span><svg class="arrow"><use href="#i-arrow"/></svg>
+        </button>
+        <p class="form-error small" data-form-error role="alert" style="display:none;color:var(--rose);margin-top:12px;text-align:center">Something went wrong. Please try again, or WhatsApp us.</p>
+        <p class="tiny subtle" style="margin-top:12px;text-align:center">We reply within 1 business day.</p>
+      </div>
+    </div>
+  </div>
+  <div class="form-success" role="status">
+    <div class="icon-box"><svg style="width:30px;height:30px"><use href="#i-check"/></svg></div>
+    <h3 class="display">Thank you, <span data-success-name>there</span>!</h3>
+    <p class="muted" style="margin-top:10px">We've got your details. The people building InvenLogic will call or email you within 1 business day.</p>
+    <div class="row" style="justify-content:center;margin-top:24px">
+      <a class="btn btn-ghost btn-sm" href="https://wa.me/919238107037" target="_blank" rel="noopener"><svg style="color:#25d366"><use href="#i-whatsapp"/></svg>Chat on WhatsApp now</a>
+    </div>
+  </div>
+</form>

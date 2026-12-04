@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>My Profile | InvenLogic</title>
+  <meta name="description" content="Your InvenLogic account.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://invenlogic.com/en/dashboard/profile">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="dashboard" data-tab="profile" data-portal id="top">
+  <!--@include sprite-->
+  <div class="dash-gate" id="dashboard-gate"><div class="spinner" aria-hidden="true"></div><p class="muted">Checking access…</p></div>
+  <div class="dash-layout" id="dashboard-app" hidden>
+    <!--@include dash-nav-->
+    <main id="main" class="dash-main">
+
+      <header class="dash-head"><div><span class="eyebrow">Account</span><h1 class="display display-md">My Profile</h1></div></header>
+      <div class="dash-grid">
+        <section class="card">
+          <div class="photo-row">
+            <span class="avatar xl" data-avatar>?</span>
+            <div>
+              <label class="btn btn-ghost btn-sm" for="pf-photo-input"><svg><use href="#i-upload"/></svg>Upload photo</label>
+              <input id="pf-photo-input" type="file" accept="image/jpeg,image/png,image/webp" hidden>
+              <p class="tiny subtle" style="margin-top:8px">JPEG, PNG or WebP, up to 5 MB.</p>
+              <p class="form-status" id="photo-status" hidden></p>
+            </div>
+          </div>
+          <form id="profile-form" class="stack" style="margin-top:18px">
+            <div class="field"><label for="pf-name">Full name</label><input class="input" id="pf-name" autocomplete="name"></div>
+            <div class="field"><label for="pf-mobile">Mobile</label><input class="input" id="pf-mobile" type="tel" autocomplete="tel"></div>
+            <div class="field"><label for="pf-state">State</label><input class="input" id="pf-state" autocomplete="address-level1"></div>
+            <div class="row"><button class="btn btn-primary btn-sm" type="submit">Save changes</button><p class="form-status" id="profile-save-status" hidden></p></div>
+          </form>
+        </section>
+        <section class="card">
+          <h2 class="display-sm">Account details</h2>
+          <dl class="kv">
+            <dt>Email</dt><dd id="ad-email">—</dd>
+            <dt>Role</dt><dd id="ad-role">—</dd>
+            <dt>Member since</dt><dd id="ad-created">—</dd>
+            <dt>Last login</dt><dd id="ad-last-login">—</dd>
+          </dl>
+        </section>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

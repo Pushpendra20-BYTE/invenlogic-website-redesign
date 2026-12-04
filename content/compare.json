@@ -1,0 +1,392 @@
+[
+  {
+    "slug": "busy",
+    "competitor": "Busy Accounting Software",
+    "title": "InvenLogic vs Busy Accounting Software",
+    "intro": "A feature-by-feature look at InvenLogic against Busy Accounting Software. The InvenLogic column below reflects what is actually shipped today; the Busy Accounting Software column is intentionally left for verified, first-hand confirmation rather than a guess — we don't publish claims about a competitor's product that we haven't checked ourselves.",
+    "note": "The InvenLogic column below is accurate as of today. The competitor column is a placeholder pending verified, first-hand research — do not treat it as confirmed until it's checked.",
+    "rows": [
+      {
+        "feature": "GST e-invoicing (IRN) generated at billing time",
+        "invenlogic": "Yes — automatic, via configured IRP partners",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Batch & serial number tracking",
+        "invenlogic": "Yes, on every stock movement",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Expiry alerts",
+        "invenlogic": "Yes — 30/60/90 days before expiry",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Multi-warehouse stock with transfers",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Cycle counts with automatic variance detection",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Mobile POS, offline-first",
+        "invenlogic": "Yes — installable PWA, syncs when back online",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Purchase orders with multi-step approvals",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "AI catalog classification (HSN/category suggestions)",
+        "invenlogic": "Yes — confidence-scored, human-reviewed",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Data hosting",
+        "invenlogic": "Google Cloud, Mumbai region (asia-south1)",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Entry-level pricing",
+        "invenlogic": "₹0/month (Free plan) to ₹4,999/month (Business)",
+        "competitor": "Confirm before publishing"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is InvenLogic a good Busy Accounting Software alternative?",
+        "a": "InvenLogic is built around GST billing, batch/expiry tracking, multi-warehouse inventory and an offline-first mobile POS in one system, with a genuinely free plan to try it on one shop. Whether it's the right Busy Accounting Software alternative for you depends on which of those you actually need — the table above is the honest starting point once the Busy Accounting Software column is verified."
+      }
+    ]
+  },
+  {
+    "slug": "marg-erp",
+    "competitor": "Marg ERP",
+    "title": "InvenLogic vs Marg ERP",
+    "intro": "A feature-by-feature look at InvenLogic against Marg ERP. The InvenLogic column below reflects what is actually shipped today; the Marg ERP column is intentionally left for verified, first-hand confirmation rather than a guess — we don't publish claims about a competitor's product that we haven't checked ourselves.",
+    "note": "The InvenLogic column below is accurate as of today. The competitor column is a placeholder pending verified, first-hand research — do not treat it as confirmed until it's checked.",
+    "rows": [
+      {
+        "feature": "GST e-invoicing (IRN) generated at billing time",
+        "invenlogic": "Yes — automatic, via configured IRP partners",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Batch & serial number tracking",
+        "invenlogic": "Yes, on every stock movement",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Expiry alerts",
+        "invenlogic": "Yes — 30/60/90 days before expiry",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Multi-warehouse stock with transfers",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Cycle counts with automatic variance detection",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Mobile POS, offline-first",
+        "invenlogic": "Yes — installable PWA, syncs when back online",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Purchase orders with multi-step approvals",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "AI catalog classification (HSN/category suggestions)",
+        "invenlogic": "Yes — confidence-scored, human-reviewed",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Data hosting",
+        "invenlogic": "Google Cloud, Mumbai region (asia-south1)",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Entry-level pricing",
+        "invenlogic": "₹0/month (Free plan) to ₹4,999/month (Business)",
+        "competitor": "Confirm before publishing"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is InvenLogic a good Marg ERP alternative?",
+        "a": "InvenLogic is built around GST billing, batch/expiry tracking, multi-warehouse inventory and an offline-first mobile POS in one system, with a genuinely free plan to try it on one shop. Whether it's the right Marg ERP alternative for you depends on which of those you actually need — the table above is the honest starting point once the Marg ERP column is verified."
+      }
+    ]
+  },
+  {
+    "slug": "mybillbook",
+    "competitor": "myBillBook",
+    "title": "InvenLogic vs myBillBook",
+    "intro": "A feature-by-feature look at InvenLogic against myBillBook. The InvenLogic column below reflects what is actually shipped today; the myBillBook column is intentionally left for verified, first-hand confirmation rather than a guess — we don't publish claims about a competitor's product that we haven't checked ourselves.",
+    "note": "The InvenLogic column below is accurate as of today. The competitor column is a placeholder pending verified, first-hand research — do not treat it as confirmed until it's checked.",
+    "rows": [
+      {
+        "feature": "GST e-invoicing (IRN) generated at billing time",
+        "invenlogic": "Yes — automatic, via configured IRP partners",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Batch & serial number tracking",
+        "invenlogic": "Yes, on every stock movement",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Expiry alerts",
+        "invenlogic": "Yes — 30/60/90 days before expiry",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Multi-warehouse stock with transfers",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Cycle counts with automatic variance detection",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Mobile POS, offline-first",
+        "invenlogic": "Yes — installable PWA, syncs when back online",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Purchase orders with multi-step approvals",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "AI catalog classification (HSN/category suggestions)",
+        "invenlogic": "Yes — confidence-scored, human-reviewed",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Data hosting",
+        "invenlogic": "Google Cloud, Mumbai region (asia-south1)",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Entry-level pricing",
+        "invenlogic": "₹0/month (Free plan) to ₹4,999/month (Business)",
+        "competitor": "Confirm before publishing"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is InvenLogic a good myBillBook alternative?",
+        "a": "InvenLogic is built around GST billing, batch/expiry tracking, multi-warehouse inventory and an offline-first mobile POS in one system, with a genuinely free plan to try it on one shop. Whether it's the right myBillBook alternative for you depends on which of those you actually need — the table above is the honest starting point once the myBillBook column is verified."
+      }
+    ]
+  },
+  {
+    "slug": "tally",
+    "competitor": "Tally",
+    "title": "InvenLogic vs Tally",
+    "intro": "A feature-by-feature look at InvenLogic against Tally. The InvenLogic column below reflects what is actually shipped today; the Tally column is intentionally left for verified, first-hand confirmation rather than a guess — we don't publish claims about a competitor's product that we haven't checked ourselves.",
+    "note": "The InvenLogic column below is accurate as of today. The competitor column is a placeholder pending verified, first-hand research — do not treat it as confirmed until it's checked.",
+    "rows": [
+      {
+        "feature": "GST e-invoicing (IRN) generated at billing time",
+        "invenlogic": "Yes — automatic, via configured IRP partners",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Batch & serial number tracking",
+        "invenlogic": "Yes, on every stock movement",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Expiry alerts",
+        "invenlogic": "Yes — 30/60/90 days before expiry",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Multi-warehouse stock with transfers",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Cycle counts with automatic variance detection",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Mobile POS, offline-first",
+        "invenlogic": "Yes — installable PWA, syncs when back online",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Purchase orders with multi-step approvals",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "AI catalog classification (HSN/category suggestions)",
+        "invenlogic": "Yes — confidence-scored, human-reviewed",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Data hosting",
+        "invenlogic": "Google Cloud, Mumbai region (asia-south1)",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Entry-level pricing",
+        "invenlogic": "₹0/month (Free plan) to ₹4,999/month (Business)",
+        "competitor": "Confirm before publishing"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is InvenLogic a good Tally alternative?",
+        "a": "InvenLogic is built around GST billing, batch/expiry tracking, multi-warehouse inventory and an offline-first mobile POS in one system, with a genuinely free plan to try it on one shop. Whether it's the right Tally alternative for you depends on which of those you actually need — the table above is the honest starting point once the Tally column is verified."
+      }
+    ]
+  },
+  {
+    "slug": "vyapar",
+    "competitor": "Vyapar",
+    "title": "InvenLogic vs Vyapar",
+    "intro": "A feature-by-feature look at InvenLogic against Vyapar. The InvenLogic column below reflects what is actually shipped today; the Vyapar column is intentionally left for verified, first-hand confirmation rather than a guess — we don't publish claims about a competitor's product that we haven't checked ourselves.",
+    "note": "The InvenLogic column below is accurate as of today. The competitor column is a placeholder pending verified, first-hand research — do not treat it as confirmed until it's checked.",
+    "rows": [
+      {
+        "feature": "GST e-invoicing (IRN) generated at billing time",
+        "invenlogic": "Yes — automatic, via configured IRP partners",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Batch & serial number tracking",
+        "invenlogic": "Yes, on every stock movement",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Expiry alerts",
+        "invenlogic": "Yes — 30/60/90 days before expiry",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Multi-warehouse stock with transfers",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Cycle counts with automatic variance detection",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Mobile POS, offline-first",
+        "invenlogic": "Yes — installable PWA, syncs when back online",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Purchase orders with multi-step approvals",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "AI catalog classification (HSN/category suggestions)",
+        "invenlogic": "Yes — confidence-scored, human-reviewed",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Data hosting",
+        "invenlogic": "Google Cloud, Mumbai region (asia-south1)",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Entry-level pricing",
+        "invenlogic": "₹0/month (Free plan) to ₹4,999/month (Business)",
+        "competitor": "Confirm before publishing"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is InvenLogic a good Vyapar alternative?",
+        "a": "InvenLogic is built around GST billing, batch/expiry tracking, multi-warehouse inventory and an offline-first mobile POS in one system, with a genuinely free plan to try it on one shop. Whether it's the right Vyapar alternative for you depends on which of those you actually need — the table above is the honest starting point once the Vyapar column is verified."
+      }
+    ]
+  },
+  {
+    "slug": "zoho-inventory",
+    "competitor": "Zoho Inventory",
+    "title": "InvenLogic vs Zoho Inventory",
+    "intro": "A feature-by-feature look at InvenLogic against Zoho Inventory. The InvenLogic column below reflects what is actually shipped today; the Zoho Inventory column is intentionally left for verified, first-hand confirmation rather than a guess — we don't publish claims about a competitor's product that we haven't checked ourselves.",
+    "note": "The InvenLogic column below is accurate as of today. The competitor column is a placeholder pending verified, first-hand research — do not treat it as confirmed until it's checked.",
+    "rows": [
+      {
+        "feature": "GST e-invoicing (IRN) generated at billing time",
+        "invenlogic": "Yes — automatic, via configured IRP partners",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Batch & serial number tracking",
+        "invenlogic": "Yes, on every stock movement",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Expiry alerts",
+        "invenlogic": "Yes — 30/60/90 days before expiry",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Multi-warehouse stock with transfers",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Cycle counts with automatic variance detection",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Mobile POS, offline-first",
+        "invenlogic": "Yes — installable PWA, syncs when back online",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Purchase orders with multi-step approvals",
+        "invenlogic": "Yes",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "AI catalog classification (HSN/category suggestions)",
+        "invenlogic": "Yes — confidence-scored, human-reviewed",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Data hosting",
+        "invenlogic": "Google Cloud, Mumbai region (asia-south1)",
+        "competitor": "Confirm before publishing"
+      },
+      {
+        "feature": "Entry-level pricing",
+        "invenlogic": "₹0/month (Free plan) to ₹4,999/month (Business)",
+        "competitor": "Confirm before publishing"
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Is InvenLogic a good Zoho Inventory alternative?",
+        "a": "InvenLogic is built around GST billing, batch/expiry tracking, multi-warehouse inventory and an offline-first mobile POS in one system, with a genuinely free plan to try it on one shop. Whether it's the right Zoho Inventory alternative for you depends on which of those you actually need — the table above is the honest starting point once the Zoho Inventory column is verified."
+      }
+    ]
+  }
+]

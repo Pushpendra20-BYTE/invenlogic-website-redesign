@@ -1,0 +1,328 @@
+[
+  {
+    "slug": "cement-dealers",
+    "name": "Cement Dealers",
+    "eyebrow": "For cement dealers & stockists",
+    "title": "GST billing, dealer credit and depot stock in one system.",
+    "intro": "High-value, bag-based stock across depots, with vendor payment tracking on every cement company order and credit limits enforced per dealer.",
+    "problemsTitle": "Three problems every business runs into — Cement Dealers",
+    "problems": [
+      {
+        "title": "High-value stock, low visibility",
+        "text": "Bag counts across depots reconciled manually, with no single live number."
+      },
+      {
+        "title": "Dealer credit terms, tracked outside the books",
+        "text": "Payment terms and outstanding balances per dealer, not enforced automatically."
+      },
+      {
+        "title": "GST invoicing done separately from stock",
+        "text": "Billing and inventory updates handled in two places instead of one."
+      }
+    ],
+    "fits": [
+      {
+        "title": "GST invoices with automatic tax calculation",
+        "text": "Every sale generates a compliant GST invoice with e-invoice IRN, automatically."
+      },
+      {
+        "title": "Vendor invoices & payment tracking",
+        "text": "Track what you owe each cement company and when it is due."
+      },
+      {
+        "title": "Customer credit limits",
+        "text": "Per-dealer limits enforced at billing time, with full order history."
+      },
+      {
+        "title": "Multi-warehouse stock across depots",
+        "text": "One stock number across every depot, with transfers and adjustments built in."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Does it handle GST e-invoicing for cement dealers?",
+        "a": "Yes — e-invoices with IRN are generated automatically at billing time via configured IRP partners, with GSTR-1 and GSTR-3B exports ready for your CA."
+      }
+    ]
+  },
+  {
+    "slug": "electrical-goods",
+    "name": "Electrical Goods Distributors",
+    "eyebrow": "For electrical goods distributors",
+    "title": "One system for stock, GST challans and dealer credit.",
+    "intro": "Wire, switchgear, fittings and appliances moving across warehouses and dealers — with GST-format delivery challans and credit limits handled per customer.",
+    "problemsTitle": "Three problems every business runs into — Electrical Goods Distributors",
+    "problems": [
+      {
+        "title": "Stock spread across warehouses, tracked separately",
+        "text": "No single view of what is where when dealers order from multiple locations."
+      },
+      {
+        "title": "Dealer credit, managed by memory",
+        "text": "Payment terms and outstanding balances per dealer, without a system enforcing limits."
+      },
+      {
+        "title": "Delivery challans made by hand",
+        "text": "GST-format challans and vehicle assignment done manually for every dispatch."
+      }
+    ],
+    "fits": [
+      {
+        "title": "Multi-warehouse stock with transfers",
+        "text": "One live number across every warehouse, with transfers and adjustments built in."
+      },
+      {
+        "title": "GST-format delivery & return challans",
+        "text": "Challans with vehicle assignment, generated in the same flow as billing."
+      },
+      {
+        "title": "Customer credit limits",
+        "text": "Per-dealer credit limits enforced at billing time, plus full order history."
+      },
+      {
+        "title": "Vendor invoices & payment tracking",
+        "text": "Supplier master with GST/PAN/IFSC validation, and payment status on every vendor invoice."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can it enforce credit limits per dealer?",
+        "a": "Yes — every customer record supports a credit limit that is checked at billing time, alongside full order and payment history."
+      }
+    ]
+  },
+  {
+    "slug": "fmcg-distributors",
+    "name": "FMCG Distributors",
+    "eyebrow": "For FMCG distributors",
+    "title": "Fast-moving stock, tracked before it expires.",
+    "intro": "High-velocity SKUs across warehouses, with expiry alerts before stock goes bad and GST-format challans for every dispatch to your retail network.",
+    "problemsTitle": "Three problems every business runs into — FMCG Distributors",
+    "problems": [
+      {
+        "title": "Expiry found out too late",
+        "text": "Fast-moving stock with expiry dates that only surface as a loss once it is unsellable."
+      },
+      {
+        "title": "Multiple warehouses, one guess at stock",
+        "text": "No single live number across warehouses feeding a growing retail network."
+      },
+      {
+        "title": "Retailer credit and delivery, tracked by hand",
+        "text": "GST challans, vehicle assignment and credit limits managed manually per retailer."
+      }
+    ],
+    "fits": [
+      {
+        "title": "Expiry alerts at 30, 60 and 90 days",
+        "text": "Alerts fire before stock becomes a write-off, not after."
+      },
+      {
+        "title": "Multi-warehouse stock with transfers",
+        "text": "One live number across every warehouse, updated as stock moves."
+      },
+      {
+        "title": "GST-format delivery challans with vehicle assignment",
+        "text": "Challans generated in the same flow as billing, vehicle assigned from your fleet."
+      },
+      {
+        "title": "Customer credit limits per retailer",
+        "text": "Credit limits enforced at billing time, with full order history per customer."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can it alert us before FMCG stock expires?",
+        "a": "Yes — expiry alerts fire at 30, 60 and 90 days before a batch expires, so you can move or discount stock before it becomes a write-off."
+      }
+    ]
+  },
+  {
+    "slug": "hardware",
+    "name": "Hardware Shops",
+    "eyebrow": "For hardware & building material shops",
+    "title": "Inventory software that knows a 2-inch fitting from a 3-inch one.",
+    "intro": "Nuts, bolts, pipes, paints and fittings in a hundred sizes and grades — tracked with custom fields instead of a notebook, billed with GST at the counter.",
+    "problemsTitle": "Three problems every business runs into — Hardware Shops",
+    "problems": [
+      {
+        "title": "Too many small SKUs, one memory",
+        "text": "Hundreds of near-identical items by size, grade and brand — impossible to track accurately by memory alone."
+      },
+      {
+        "title": "Supplier credit, tracked on paper",
+        "text": "Multiple suppliers, different payment terms, no single view of who you owe and when."
+      },
+      {
+        "title": "Counter billing slows down for GST",
+        "text": "Manual GST calculation at the counter while a customer waits."
+      }
+    ],
+    "fits": [
+      {
+        "title": "Custom fields for size, grade & material",
+        "text": "Add the attributes your catalog actually needs — size, gauge, brand, material — without a rebuild."
+      },
+      {
+        "title": "Barcode scanning at the counter",
+        "text": "Scan existing barcodes for fast billing on the mobile POS, even offline."
+      },
+      {
+        "title": "Purchase orders & vendor tracking",
+        "text": "POs, goods receipt and vendor payment status for every supplier, with GST/PAN validation."
+      },
+      {
+        "title": "GST invoices with automatic tax",
+        "text": "Counter sales and wholesale orders both get a compliant GST invoice, automatically."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can InvenLogic handle a catalog with hundreds of near-identical SKUs?",
+        "a": "Yes — custom fields let you record size, grade, material and any other attribute your catalog needs, and bulk Excel/CSV import brings your existing list over with duplicate detection so re-uploads stay safe."
+      },
+      {
+        "q": "Does it print barcode labels for products that don't have one?",
+        "a": "Not yet — a barcode label generator is on the roadmap. Scanning existing barcodes at checkout on the mobile POS is live today."
+      }
+    ]
+  },
+  {
+    "slug": "industrial-equipment",
+    "name": "Industrial Equipment Dealers",
+    "eyebrow": "For industrial equipment dealers",
+    "title": "Every machine tracked by serial number, not a paper register.",
+    "intro": "High-value equipment and spares tracked by serial number and custom make/model attributes, with a full purchase trail from vendor order to goods receipt.",
+    "problemsTitle": "Three problems every business runs into — Industrial Equipment Dealers",
+    "problems": [
+      {
+        "title": "Serial numbers, tracked on paper",
+        "text": "Warranty and service history tied to a serial number that lives in a register, not the system that bills the customer."
+      },
+      {
+        "title": "Spares inventory, separate from equipment",
+        "text": "Machines and their spare parts tracked as if they were unrelated catalogs."
+      },
+      {
+        "title": "Vendor orders with no approval trail",
+        "text": "High-value purchase orders approved informally, hard to audit later."
+      }
+    ],
+    "fits": [
+      {
+        "title": "Serial number tracking on every movement",
+        "text": "Every unit tracked individually from receipt to sale, not just as a quantity."
+      },
+      {
+        "title": "Custom fields for make, model & specification",
+        "text": "Record the exact attributes your equipment catalog needs."
+      },
+      {
+        "title": "Purchase orders with multi-step approvals",
+        "text": "Approval workflows and goods receipt notes for every vendor order."
+      },
+      {
+        "title": "Vendor master with GST/PAN/IFSC validation",
+        "text": "Supplier data validated at entry, with payment tracking on every invoice."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can it track individual machines by serial number?",
+        "a": "Yes — serial number tracking is built into inventory, recording every unit individually from goods receipt through to sale, alongside custom fields for make, model and specification."
+      }
+    ]
+  },
+  {
+    "slug": "retail-wholesale-traders",
+    "name": "Retail & Wholesale Traders",
+    "eyebrow": "For traders selling both retail and wholesale",
+    "title": "One counter, one ledger, two kinds of customer.",
+    "intro": "Bill a walk-in customer at the counter and a wholesale order to a dealer from the same catalog and stock — with separate retail and wholesale customer segments.",
+    "problemsTitle": "Three problems every business runs into — Retail & Wholesale Traders",
+    "problems": [
+      {
+        "title": "Two businesses, two sets of records",
+        "text": "Retail counter sales and wholesale orders tracked in different tools or spreadsheets."
+      },
+      {
+        "title": "One catalog, inconsistent pricing logic",
+        "text": "No clean way to treat a wholesale customer differently from a walk-in one."
+      },
+      {
+        "title": "GST compliance across both channels",
+        "text": "Separate invoicing flows mean separate chances to make a filing mistake."
+      }
+    ],
+    "fits": [
+      {
+        "title": "Retail and wholesale customer segments",
+        "text": "Customer records support retail, wholesale and pharmacy segments out of the box."
+      },
+      {
+        "title": "Mobile POS for the counter",
+        "text": "Fast counter billing on a phone, offline-first, for walk-in customers."
+      },
+      {
+        "title": "GST invoices for every channel",
+        "text": "Automatic tax calculation and e-invoice IRN whether it is a counter sale or a bulk order."
+      },
+      {
+        "title": "Customer credit limits for wholesale accounts",
+        "text": "Credit terms enforced per customer, without affecting cash retail sales."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can one system handle both retail counter sales and wholesale orders?",
+        "a": "Yes — customer records support retail, wholesale and pharmacy segments, and both counter sales (via the mobile POS) and wholesale invoicing run on the same GST billing and stock data."
+      }
+    ]
+  },
+  {
+    "slug": "steel-traders",
+    "name": "Steel Traders",
+    "eyebrow": "For steel traders & stockists",
+    "title": "Track steel by lot, grade and yard — not by memory.",
+    "intro": "Coils, bars and sheets tracked by batch/lot and custom grade or gauge fields, with purchase orders and goods receipt from every mill or supplier.",
+    "problemsTitle": "Three problems every business runs into — Steel Traders",
+    "problems": [
+      {
+        "title": "Material identity gets lost after receipt",
+        "text": "Lot and grade information from the mill invoice does not carry through to what you actually sell."
+      },
+      {
+        "title": "Yard stock, tracked outlet by outlet",
+        "text": "Multiple yards or godowns with no single stock number across all of them."
+      },
+      {
+        "title": "Purchase approvals with no audit trail",
+        "text": "Large-value purchase orders approved informally, hard to trace after the fact."
+      }
+    ],
+    "fits": [
+      {
+        "title": "Batch tracking on every movement",
+        "text": "Record lot/batch data on receipt and carry it through every sale, transfer and adjustment."
+      },
+      {
+        "title": "Custom fields for grade, size & gauge",
+        "text": "Add the exact attributes your trade needs without changing how the catalog works."
+      },
+      {
+        "title": "Multi-warehouse stock across yards",
+        "text": "One stock number across every yard or godown, with transfers between them."
+      },
+      {
+        "title": "Purchase orders with multi-step approvals",
+        "text": "PO approval workflows and goods receipt notes for every mill or supplier order."
+      }
+    ],
+    "faqs": [
+      {
+        "q": "Can it track steel by lot or heat number?",
+        "a": "Yes — batch tracking records lot/batch data on every stock movement, from goods receipt through to the final sale."
+      }
+    ]
+  }
+]

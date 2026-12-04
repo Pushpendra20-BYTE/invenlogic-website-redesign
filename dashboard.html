@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Overview | InvenLogic</title>
+  <meta name="description" content="Your InvenLogic account.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://invenlogic.com/en/dashboard">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="dashboard" data-tab="overview" data-portal id="top">
+  <!--@include sprite-->
+  <div class="dash-gate" id="dashboard-gate"><div class="spinner" aria-hidden="true"></div><p class="muted">Checking access…</p></div>
+  <div class="dash-layout" id="dashboard-app" hidden>
+    <!--@include dash-nav-->
+    <main id="main" class="dash-main">
+
+      <header class="dash-head"><div><span class="eyebrow">Overview</span><h1 class="display display-md">Namaste, <span id="dash-hello">—</span></h1></div></header>
+      <div class="dash-grid">
+        <section class="card">
+          <div class="row" style="justify-content:space-between"><h2 class="display-sm">Profile</h2><a class="link-arrow" href="/dashboard/profile.html">Edit profile <svg><use href="#i-arrow"/></svg></a></div>
+          <dl class="kv">
+            <dt>Email</dt><dd id="dash-email">—</dd>
+            <dt>Mobile</dt><dd id="dash-mobile">—</dd>
+            <dt>State</dt><dd id="dash-state">—</dd>
+            <dt>Member since</dt><dd id="dash-member-since">—</dd>
+            <dt>Last login</dt><dd id="dash-last-login">—</dd>
+          </dl>
+        </section>
+        <section class="card">
+          <div class="row" style="justify-content:space-between"><h2 class="display-sm">Notifications</h2><a class="link-arrow" href="/dashboard/notifications.html">View all <svg><use href="#i-arrow"/></svg></a></div>
+          <div id="dash-notifications-preview"><div class="spinner sm" aria-hidden="true"></div></div>
+        </section>
+      </div>
+      <div class="grid grid-4" style="margin-top:16px">
+        <a class="card spotlight dash-link" href="/dashboard/company.html"><span class="icon-box sm"><svg><use href="#i-store"/></svg></span><b>Company</b><small>Business name on file</small></a>
+        <a class="card spotlight dash-link" href="/dashboard/notifications.html"><span class="icon-box sm"><svg><use href="#i-bell"/></svg></span><b>Notifications</b><small>Alerts sent to your account</small></a>
+        <a class="card spotlight dash-link" href="/dashboard/security.html"><span class="icon-box sm"><svg><use href="#i-shield"/></svg></span><b>Security</b><small>Password &amp; account safety</small></a>
+        <a class="card spotlight dash-link" href="/dashboard/support.html"><span class="icon-box sm"><svg><use href="#i-headset"/></svg></span><b>Support</b><small>Reach the InvenLogic team</small></a>
+      </div>
+      <section class="card soon-card" style="margin-top:16px">
+        <span class="badge-soon" style="margin:0">Coming soon</span>
+        <h2 class="display-sm" style="margin-top:10px">More modules coming soon</h2>
+        <p class="muted">Inventory, billing, and GST tools will appear here once your account is upgraded to the full InvenLogic product.</p>
+      </section>
+    </main>
+  </div>
+</body>
+</html>

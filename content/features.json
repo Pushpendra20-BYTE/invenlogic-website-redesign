@@ -1,0 +1,1109 @@
+[
+  {
+    "slug": "accounting",
+    "name": "Accounting",
+    "soon": false,
+    "tagline": "Double-entry accounting connected to your invoices and GST — not a separate tool to reconcile.",
+    "overview": "Every invoice and purchase posts through to your books automatically, so your trial balance is never a month behind.",
+    "benefits": [
+      {
+        "title": "Nothing to re-enter",
+        "text": "Sales and purchases post to ledgers as they happen."
+      },
+      {
+        "title": "Reports on demand",
+        "text": "Trial balance, P&L and balance sheet, always current."
+      },
+      {
+        "title": "Set up your way",
+        "text": "Ledger groups, cost centers and opening balances configured to your business."
+      }
+    ],
+    "items": [
+      {
+        "name": "Double-entry ledgers",
+        "live": true
+      },
+      {
+        "name": "Ledger groups & cost centers",
+        "live": true
+      },
+      {
+        "name": "Opening balances",
+        "live": true
+      },
+      {
+        "name": "Credit limits",
+        "live": true
+      },
+      {
+        "name": "TDS configuration",
+        "live": true
+      },
+      {
+        "name": "Trial balance",
+        "live": true
+      },
+      {
+        "name": "Profit & loss",
+        "live": true
+      },
+      {
+        "name": "Balance sheet",
+        "live": true
+      },
+      {
+        "name": "Bank reconciliation automation",
+        "live": false
+      },
+      {
+        "name": "Multi-currency",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Configure ledger groups and opening balances once",
+      "Invoices and purchases post automatically",
+      "Pull trial balance, P&L or balance sheet anytime",
+      "Export for your CA at filing time"
+    ],
+    "faqs": [
+      {
+        "q": "Is this full double-entry accounting?",
+        "a": "Yes — ledger groups, cost centers and the standard financial statements are built in, available from the Business plan upward."
+      }
+    ],
+    "ctaTitle": "Ready to see Accounting in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "ai",
+    "name": "AI",
+    "soon": false,
+    "tagline": "AI that quietly keeps your catalog clean — and tells you when it's not sure.",
+    "overview": "Every new product gets an AI-suggested category and HSN code with a confidence score. Low-confidence suggestions wait for a human — AI never edits your books alone.",
+    "benefits": [
+      {
+        "title": "Less manual tagging",
+        "text": "New SKUs get classified automatically."
+      },
+      {
+        "title": "Human stays in the loop",
+        "text": "Uncertain suggestions route to a review queue, not straight into your catalog."
+      },
+      {
+        "title": "Costs stay predictable",
+        "text": "Per-tenant AI usage budgets and tracking are built in."
+      }
+    ],
+    "items": [
+      {
+        "name": "AI catalog classification (HSN & category suggestions)",
+        "live": true
+      },
+      {
+        "name": "Confidence scoring",
+        "live": true
+      },
+      {
+        "name": "Human review queue",
+        "live": true
+      },
+      {
+        "name": "Per-tenant AI cost caps",
+        "live": true
+      },
+      {
+        "name": "Conversational reports (natural language queries)",
+        "live": false
+      },
+      {
+        "name": "Voice commands",
+        "live": false
+      },
+      {
+        "name": "Business forecasting",
+        "live": false
+      },
+      {
+        "name": "Auto-reorder suggestions",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Add a new product",
+      "AI suggests category, HSN and attributes with a confidence score",
+      "Low-confidence suggestions go to a review queue",
+      "A human confirms before it's final"
+    ],
+    "faqs": [
+      {
+        "q": "Can I ask it questions in plain language?",
+        "a": "Not yet — conversational natural-language queries are on the roadmap. Catalog classification is live today."
+      },
+      {
+        "q": "Does AI ever edit my books directly?",
+        "a": "No — every AI suggestion has a confidence score, and anything uncertain waits for a human to confirm."
+      }
+    ],
+    "ctaTitle": "Ready to see AI in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "analytics",
+    "name": "Analytics",
+    "soon": false,
+    "tagline": "The same real-time data as Reports, viewed as trends instead of line items.",
+    "overview": "Analytics today means sales trend and stock-value views built on live reporting data — deeper cross-module business intelligence is what we're building toward next.",
+    "benefits": [
+      {
+        "title": "Trends, not just totals",
+        "text": "See sales and stock movement over time."
+      },
+      {
+        "title": "Built on real data",
+        "text": "Same live figures that power your reports."
+      }
+    ],
+    "items": [
+      {
+        "name": "Sales trend views",
+        "live": true
+      },
+      {
+        "name": "Stock value trends",
+        "live": true
+      },
+      {
+        "name": "Dashboard KPIs",
+        "live": true
+      },
+      {
+        "name": "Cross-module business intelligence",
+        "live": false
+      },
+      {
+        "name": "Predictive analytics",
+        "live": false
+      }
+    ],
+    "steps": [
+      "View trend charts on the dashboard",
+      "Compare periods across outlets"
+    ],
+    "faqs": [
+      {
+        "q": "Is this full business intelligence?",
+        "a": "Not yet — today's analytics are trend views on live reporting data. Deeper BI is on the roadmap."
+      }
+    ],
+    "ctaTitle": "Ready to see Analytics in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "attendance",
+    "name": "Attendance",
+    "soon": true,
+    "tagline": "Employee attendance tracking — planned alongside HRMS and payroll.",
+    "overview": "Attendance and HR record-keeping are on our roadmap, planned to work alongside payroll once that ships.",
+    "benefits": [
+      {
+        "title": "Planned: attendance capture",
+        "text": "Clock-in/out tracking per employee."
+      },
+      {
+        "title": "Planned: leave management",
+        "text": "Track leave balances and approvals."
+      },
+      {
+        "title": "Planned: payroll integration",
+        "text": "Attendance feeds directly into salary runs."
+      }
+    ],
+    "items": [
+      {
+        "name": "Attendance capture",
+        "live": false
+      },
+      {
+        "name": "Leave management",
+        "live": false
+      },
+      {
+        "name": "Shift scheduling",
+        "live": false
+      },
+      {
+        "name": "Payroll integration",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Not yet available"
+    ],
+    "faqs": [
+      {
+        "q": "Is attendance tracking live?",
+        "a": "Not yet — it's planned alongside HRMS and payroll. Contact us to be notified at launch."
+      }
+    ],
+    "ctaTitle": "Want to know when Attendance ships?",
+    "ctaPrimary": "Get notified"
+  },
+  {
+    "slug": "automation",
+    "name": "Automation",
+    "soon": true,
+    "tagline": "Email alerts are live today — broader workflow automation is what we're building next.",
+    "overview": "InvenLogic already emails you when something needs attention. Configurable workflows, recurring invoices and webhooks are next.",
+    "benefits": [
+      {
+        "title": "Already live: proactive alerts",
+        "text": "Expiry, low-stock and pending-document emails today."
+      },
+      {
+        "title": "Coming: your own workflows",
+        "text": "Trigger actions on the conditions that matter to you."
+      },
+      {
+        "title": "Coming: integrations via webhooks",
+        "text": "Connect InvenLogic events to other tools."
+      }
+    ],
+    "items": [
+      {
+        "name": "Email alerts (expiry, low stock, pending documents)",
+        "live": true
+      },
+      {
+        "name": "Custom workflow automation",
+        "live": false
+      },
+      {
+        "name": "Recurring invoices",
+        "live": false
+      },
+      {
+        "name": "Scheduled reports",
+        "live": false
+      },
+      {
+        "name": "Payment reminders",
+        "live": false
+      },
+      {
+        "name": "Webhooks",
+        "live": false
+      },
+      {
+        "name": "Field update rules",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Today: get emailed when stock or documents need attention",
+      "Next: define your own trigger-based workflows"
+    ],
+    "faqs": [
+      {
+        "q": "Can I automate recurring invoices today?",
+        "a": "Not yet — that's on the roadmap. Email alerts for expiry, low stock and pending documents are live now."
+      }
+    ],
+    "ctaTitle": "Want to know when Automation ships?",
+    "ctaPrimary": "Get notified"
+  },
+  {
+    "slug": "crm",
+    "name": "CRM",
+    "soon": true,
+    "tagline": "Lead and pipeline management — planned to sit alongside Sales.",
+    "overview": "Customer master data with credit limits and order history is live today under Sales. Dedicated lead and pipeline tracking is what we're building next.",
+    "benefits": [
+      {
+        "title": "Already live: customer records",
+        "text": "GSTIN, credit limits and order history per customer."
+      },
+      {
+        "title": "Coming: lead management",
+        "text": "Track prospects before they become customers."
+      },
+      {
+        "title": "Coming: sales pipeline",
+        "text": "Visualize deals from lead to close."
+      }
+    ],
+    "items": [
+      {
+        "name": "Customer master with credit limits",
+        "live": true
+      },
+      {
+        "name": "Order history",
+        "live": true
+      },
+      {
+        "name": "Lead management",
+        "live": false
+      },
+      {
+        "name": "Sales pipeline",
+        "live": false
+      },
+      {
+        "name": "Quotation-to-deal tracking",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Today: manage customer records under Sales",
+      "Next: track leads before they convert",
+      "Next: visualize your sales pipeline"
+    ],
+    "faqs": [
+      {
+        "q": "Is CRM available today?",
+        "a": "Not as a dedicated module — customer records and order history are live under Sales. Lead and pipeline management are on the roadmap."
+      }
+    ],
+    "ctaTitle": "Want to know when CRM ships?",
+    "ctaPrimary": "Get notified"
+  },
+  {
+    "slug": "dashboard",
+    "name": "Dashboard",
+    "soon": false,
+    "tagline": "The KPIs an owner checks first thing, across every outlet, in one screen.",
+    "overview": "Your dashboard rolls up sales, stock and receivables across outlets — the same live data that powers Reports.",
+    "benefits": [
+      {
+        "title": "One screen, every outlet",
+        "text": "KPIs roll up across your whole business."
+      },
+      {
+        "title": "Always current",
+        "text": "No manual refresh or month-end wait."
+      }
+    ],
+    "items": [
+      {
+        "name": "Cross-outlet KPIs",
+        "live": true
+      },
+      {
+        "name": "Sales summaries",
+        "live": true
+      },
+      {
+        "name": "Stock value",
+        "live": true
+      },
+      {
+        "name": "Outstanding receivables",
+        "live": true
+      },
+      {
+        "name": "Customizable widgets",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Log in to see today's KPIs",
+      "Drill into any number via Reports"
+    ],
+    "faqs": [
+      {
+        "q": "Can I customize the dashboard layout?",
+        "a": "Not yet — customizable widgets are on the roadmap."
+      }
+    ],
+    "ctaTitle": "Ready to see Dashboard in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "gst-billing",
+    "name": "GST Billing Software",
+    "soon": false,
+    "tagline": "From counter sale to GST invoice in one flow — with e-invoicing that just works.",
+    "overview": "Bill at the counter or from the office, and get a compliant GST invoice with IRN automatically — no separate e-invoicing portal to juggle.",
+    "benefits": [
+      {
+        "title": "IRN without the manual step",
+        "text": "E-invoices generate and get acknowledged at billing time via IRP partners."
+      },
+      {
+        "title": "CA-ready exports",
+        "text": "GSTR-1 and GSTR-3B exports every month, formatted for filing."
+      },
+      {
+        "title": "Every document type covered",
+        "text": "Challans, credit notes and returns — not just invoices."
+      }
+    ],
+    "items": [
+      {
+        "name": "GST invoices with automatic tax calculation",
+        "live": true
+      },
+      {
+        "name": "E-invoice (IRN) generation with cancellation & retry",
+        "live": true
+      },
+      {
+        "name": "GSTR-1 & GSTR-3B exports",
+        "live": true
+      },
+      {
+        "name": "Delivery & return challans",
+        "live": true
+      },
+      {
+        "name": "Credit notes & returns",
+        "live": true
+      },
+      {
+        "name": "HSN/GST code mapping",
+        "live": true
+      },
+      {
+        "name": "CGST/SGST/IGST determination",
+        "live": true
+      },
+      {
+        "name": "E-Way Bill generation",
+        "live": false
+      },
+      {
+        "name": "Debit notes",
+        "live": false
+      },
+      {
+        "name": "Thermal printer templates",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Raise an invoice at the counter or from the dashboard",
+      "IRN generates automatically via your IRP partner",
+      "Export GSTR-1/3B at month-end",
+      "Hand off to your CA — no manual reconciliation"
+    ],
+    "faqs": [
+      {
+        "q": "Does it generate e-invoices automatically?",
+        "a": "Yes — IRN generation happens at billing time, with cancellation and retry handling built in."
+      },
+      {
+        "q": "What about E-Way Bills?",
+        "a": "E-Way Bill generation is on the roadmap and not live yet."
+      },
+      {
+        "q": "Does InvenLogic reconcile GSTR-2B automatically?",
+        "a": "Not today — automatic GSTR-2B/ITC matching against vendor filings isn't built yet. What is live: your GSTR-1 and GSTR-3B exports are generated from the same invoice data, so the two returns can't drift apart the way they do when you prepare them by hand, and reverse-charge/input tax credit is tracked on every purchase."
+      },
+      {
+        "q": "How can I avoid GST reconciliation mismatches at filing time?",
+        "a": "Most mismatches come from GSTR-1 and GSTR-3B being prepared separately, by hand, from different records. InvenLogic generates both exports from the same underlying invoices, so there's nothing to reconcile between them — and HSN mapping, place-of-supply and CGST/SGST/IGST are calculated automatically on every invoice instead of at month-end."
+      }
+    ],
+    "ctaTitle": "Ready to see GST Billing Software in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "inventory",
+    "name": "Inventory Management",
+    "soon": false,
+    "tagline": "Know exactly what is on every shelf, in every outlet — and what is about to expire.",
+    "overview": "InvenLogic tracks stock at batch and serial level across every warehouse you run, with transfers, adjustments and cycle counts built in — not bolted on.",
+    "benefits": [
+      {
+        "title": "Never sell expired stock",
+        "text": "Expiry alerts fire 30, 60 and 90 days out, before it becomes a loss."
+      },
+      {
+        "title": "One number, every outlet",
+        "text": "Multi-warehouse stock levels stay in sync as transfers happen."
+      },
+      {
+        "title": "Counts that reconcile",
+        "text": "Cycle counts flag variance automatically instead of silent shrinkage."
+      }
+    ],
+    "items": [
+      {
+        "name": "Multi-warehouse stock",
+        "live": true
+      },
+      {
+        "name": "Batch tracking",
+        "live": true
+      },
+      {
+        "name": "Serial tracking",
+        "live": true
+      },
+      {
+        "name": "Expiry alerts (30/60/90 days)",
+        "live": true
+      },
+      {
+        "name": "Stock transfers",
+        "live": true
+      },
+      {
+        "name": "Inventory adjustments",
+        "live": true
+      },
+      {
+        "name": "Cycle counts with variance detection",
+        "live": true
+      },
+      {
+        "name": "Bulk import from Excel/CSV",
+        "live": true
+      },
+      {
+        "name": "Barcode label generator",
+        "live": false
+      },
+      {
+        "name": "Composite items / bundles",
+        "live": false
+      },
+      {
+        "name": "Bin-level locations",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Add products (manually or bulk import)",
+      "Stock updates as you purchase and sell",
+      "Transfer between warehouses as needed",
+      "Get alerted before batches expire"
+    ],
+    "faqs": [
+      {
+        "q": "Does it track batch and serial numbers?",
+        "a": "Yes — every stock movement records batch or serial data where applicable, and expiry alerts are generated 30/60/90 days ahead."
+      },
+      {
+        "q": "Can I run multiple warehouses?",
+        "a": "Yes, multi-warehouse stock levels and transfers are built into every plan from Growth upward."
+      }
+    ],
+    "ctaTitle": "Ready to see Inventory Management in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "manufacturing",
+    "name": "Manufacturing ERP",
+    "soon": true,
+    "tagline": "Bill of materials and production tracking for manufacturers — on our roadmap.",
+    "overview": "InvenLogic's inventory, purchasing and accounting already suit light manufacturers. Dedicated BOM and production-order tracking is planned next.",
+    "benefits": [
+      {
+        "title": "Works today for raw-material stock",
+        "text": "Track raw materials and finished goods as regular inventory now."
+      },
+      {
+        "title": "Coming: bill of materials",
+        "text": "Define what goes into each finished product."
+      },
+      {
+        "title": "Coming: production orders",
+        "text": "Track a job from raw material to finished stock."
+      }
+    ],
+    "items": [
+      {
+        "name": "Bill of materials",
+        "live": false
+      },
+      {
+        "name": "Production orders",
+        "live": false
+      },
+      {
+        "name": "Work-in-progress tracking",
+        "live": false
+      },
+      {
+        "name": "Shop floor scheduling",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Today: track raw materials and finished goods via Inventory",
+      "Next: define BOMs per finished product",
+      "Next: raise and track production orders"
+    ],
+    "faqs": [
+      {
+        "q": "Is manufacturing ERP available today?",
+        "a": "Not yet — this is on our roadmap. Inventory, purchasing and accounting are live and usable by light manufacturers today."
+      }
+    ],
+    "ctaTitle": "Want to know when Manufacturing ERP ships?",
+    "ctaPrimary": "Get notified"
+  },
+  {
+    "slug": "mobile",
+    "name": "Mobile App",
+    "soon": false,
+    "tagline": "A point-of-sale your counter staff will actually use — even when the internet blips.",
+    "overview": "The mobile POS runs as an installable PWA — offline-first, so billing never stops for a bad connection.",
+    "benefits": [
+      {
+        "title": "Works without internet",
+        "text": "Sales queue locally and sync automatically when back online."
+      },
+      {
+        "title": "No app store needed",
+        "text": "Installs straight from the browser as a PWA."
+      },
+      {
+        "title": "Built for the counter",
+        "text": "Barcode scanning and fast cart entry."
+      }
+    ],
+    "items": [
+      {
+        "name": "Offline-first sales",
+        "live": true
+      },
+      {
+        "name": "Barcode scanning",
+        "live": true
+      },
+      {
+        "name": "Fast cart entry",
+        "live": true
+      },
+      {
+        "name": "Receipt printing",
+        "live": true
+      },
+      {
+        "name": "Runs as an installable PWA",
+        "live": true
+      },
+      {
+        "name": "Native Android/iOS app store apps",
+        "live": false
+      },
+      {
+        "name": "Push notifications",
+        "live": false
+      },
+      {
+        "name": "Mobile approvals dashboard",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Install the PWA on any phone",
+      "Bill customers at the counter, online or offline",
+      "Sales sync automatically when connected"
+    ],
+    "faqs": [
+      {
+        "q": "Is there an app on the Play Store / App Store?",
+        "a": "Not yet — today it runs as an installable Progressive Web App, no app store required."
+      }
+    ],
+    "ctaTitle": "Ready to see Mobile App in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "payroll",
+    "name": "Payroll Software",
+    "soon": true,
+    "tagline": "Salary processing and statutory compliance — planned for a future release.",
+    "overview": "Payroll is not part of InvenLogic today. We're sharing the roadmap honestly rather than promising a date.",
+    "benefits": [
+      {
+        "title": "Planned: salary processing",
+        "text": "Run monthly payroll with statutory deductions."
+      },
+      {
+        "title": "Planned: payslips",
+        "text": "Generate and distribute payslips automatically."
+      },
+      {
+        "title": "Planned: compliance filings",
+        "text": "PF, ESI and TDS handled within the platform."
+      }
+    ],
+    "items": [
+      {
+        "name": "Salary processing",
+        "live": false
+      },
+      {
+        "name": "Statutory deductions (PF/ESI/TDS)",
+        "live": false
+      },
+      {
+        "name": "Payslip generation",
+        "live": false
+      },
+      {
+        "name": "Compliance filings",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Not yet available"
+    ],
+    "faqs": [
+      {
+        "q": "When is payroll launching?",
+        "a": "We don't have a committed date yet — talk to our team to be notified when it ships."
+      }
+    ],
+    "ctaTitle": "Want to know when Payroll Software ships?",
+    "ctaPrimary": "Get notified"
+  },
+  {
+    "slug": "purchase",
+    "name": "Purchase & Vendor Management Software",
+    "soon": false,
+    "tagline": "A clean purchase trail from PO to goods receipt to vendor payment.",
+    "overview": "Purchase orders, approvals and goods receipt notes keep your buying process auditable end to end.",
+    "benefits": [
+      {
+        "title": "Approvals where you want them",
+        "text": "Multi-step PO approval workflows."
+      },
+      {
+        "title": "Stock reconciles on receipt",
+        "text": "GRNs update inventory automatically."
+      },
+      {
+        "title": "Vendor data validated",
+        "text": "GST, PAN and banking details checked at entry."
+      }
+    ],
+    "items": [
+      {
+        "name": "Purchase orders",
+        "live": true
+      },
+      {
+        "name": "Multi-step approvals",
+        "live": true
+      },
+      {
+        "name": "Goods receipt notes (GRN)",
+        "live": true
+      },
+      {
+        "name": "Vendor invoices & payment tracking",
+        "live": true
+      },
+      {
+        "name": "Supplier master with GST/PAN/IFSC validation",
+        "live": true
+      },
+      {
+        "name": "Purchase returns workflow",
+        "live": false
+      },
+      {
+        "name": "Vendor cost analysis dashboards",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Raise a purchase order",
+      "Route through approvals",
+      "Record goods receipt (GRN)",
+      "Track vendor payment status"
+    ],
+    "faqs": [
+      {
+        "q": "Can I set up approval levels?",
+        "a": "Yes — purchase orders support multi-step approval workflows."
+      }
+    ],
+    "ctaTitle": "Ready to see Purchase & Vendor Management Software in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "reports",
+    "name": "Reports & Analytics Software",
+    "soon": false,
+    "tagline": "The numbers an owner checks daily, ready before you ask.",
+    "overview": "Sales, stock and receivables reports that update as your business moves — no month-end spreadsheet exercise.",
+    "benefits": [
+      {
+        "title": "Daily visibility",
+        "text": "Sales summaries and top products, every day."
+      },
+      {
+        "title": "Catch problems early",
+        "text": "Expiry pipeline and outstanding receivables in view."
+      },
+      {
+        "title": "Cross-outlet KPIs",
+        "text": "Dashboard numbers roll up across every outlet."
+      }
+    ],
+    "items": [
+      {
+        "name": "Daily sales summaries",
+        "live": true
+      },
+      {
+        "name": "Top products by sales",
+        "live": true
+      },
+      {
+        "name": "Expiry pipeline reports",
+        "live": true
+      },
+      {
+        "name": "Stock value reports",
+        "live": true
+      },
+      {
+        "name": "Supplier performance",
+        "live": true
+      },
+      {
+        "name": "Outstanding receivables",
+        "live": true
+      },
+      {
+        "name": "Dashboard KPIs across outlets",
+        "live": true
+      },
+      {
+        "name": "Custom report builder",
+        "live": false
+      },
+      {
+        "name": "Scheduled report delivery",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Open the dashboard for daily KPIs",
+      "Drill into sales, stock or receivables reports",
+      "Export what you need for review"
+    ],
+    "faqs": [
+      {
+        "q": "Can I schedule reports to be emailed?",
+        "a": "Not yet — scheduled report delivery is on the roadmap. Reports are viewable and exportable on demand today."
+      }
+    ],
+    "ctaTitle": "Ready to see Reports & Analytics Software in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "sales",
+    "name": "Sales Management Software",
+    "soon": false,
+    "tagline": "From quotation to invoice to customer history, without switching tools.",
+    "overview": "Sales documents flow into each other — a quotation becomes an invoice, and every sale updates the customer record automatically.",
+    "benefits": [
+      {
+        "title": "Faster quote-to-cash",
+        "text": "Convert a quotation to an invoice in one click."
+      },
+      {
+        "title": "Customer history at a glance",
+        "text": "Every past order, credit note and payment in one place."
+      },
+      {
+        "title": "Credit under control",
+        "text": "Per-customer credit limits enforced at billing time."
+      }
+    ],
+    "items": [
+      {
+        "name": "Quotations",
+        "live": true
+      },
+      {
+        "name": "GST invoices",
+        "live": true
+      },
+      {
+        "name": "Sales returns & credit notes",
+        "live": true
+      },
+      {
+        "name": "Customer master with credit limits",
+        "live": true
+      },
+      {
+        "name": "Customer order history",
+        "live": true
+      },
+      {
+        "name": "Lead management",
+        "live": false
+      },
+      {
+        "name": "Sales pipeline",
+        "live": false
+      },
+      {
+        "name": "Sales order tracking (separate from invoices)",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Raise a quotation",
+      "Convert to invoice on confirmation",
+      "Track payments against the invoice",
+      "Review customer history anytime"
+    ],
+    "faqs": [
+      {
+        "q": "Is there a CRM-style pipeline?",
+        "a": "Not yet — lead management and pipeline tracking are on the roadmap. Quotations, invoices and customer history are live today."
+      },
+      {
+        "q": "What software do wholesalers use for billing and stock?",
+        "a": "Wholesalers need GST billing, customer credit limits and multi-warehouse stock in one place — not three separate tools. InvenLogic combines sales and GST invoicing with multi-warehouse inventory, delivery challans and vehicle assignment, built for distributors and wholesalers."
+      }
+    ],
+    "ctaTitle": "Ready to see Sales Management Software in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "security",
+    "name": "Security & Admin",
+    "soon": false,
+    "tagline": "Your data stays yours — isolated at the database level, auditable end to end, hosted in India.",
+    "overview": "Every tenant is isolated with row-level security, every action is logged, and your data never leaves Google Cloud's Mumbai region.",
+    "benefits": [
+      {
+        "title": "Tenant isolation",
+        "text": "Row-level security enforced at the database, not just the app layer."
+      },
+      {
+        "title": "Full audit trail",
+        "text": "Every document action logged with a timeline."
+      },
+      {
+        "title": "DPDP-ready",
+        "text": "Export, correction and erasure rights built in."
+      }
+    ],
+    "items": [
+      {
+        "name": "Row-level tenant isolation",
+        "live": true
+      },
+      {
+        "name": "Owner/Cashier/Accountant roles",
+        "live": true
+      },
+      {
+        "name": "Full audit trail",
+        "live": true
+      },
+      {
+        "name": "DPDP Act 2023 data rights",
+        "live": true
+      },
+      {
+        "name": "Hosted in India (GCP Mumbai)",
+        "live": true
+      },
+      {
+        "name": "Custom granular permissions",
+        "live": false
+      },
+      {
+        "name": "SSO (Google/Microsoft)",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Invite team members with a role",
+      "Every action is logged automatically",
+      "Export or erase data on request, per DPDP rights"
+    ],
+    "faqs": [
+      {
+        "q": "Where is data hosted?",
+        "a": "Google Cloud's Mumbai region (asia-south1) — it never leaves India."
+      }
+    ],
+    "ctaTitle": "Ready to see Security & Admin in action?",
+    "ctaPrimary": "Book a demo"
+  },
+  {
+    "slug": "warehouse",
+    "name": "Warehouse Management",
+    "soon": true,
+    "tagline": "Multi-warehouse stock is live today — bin-level warehouse operations are what we're building next.",
+    "overview": "You can already run multiple warehouses with transfers and adjustments. Bin locations, pick lists and fulfillment workflows are the next layer we're building on top.",
+    "benefits": [
+      {
+        "title": "Already live: multi-warehouse stock",
+        "text": "Track and transfer stock across every outlet today."
+      },
+      {
+        "title": "Coming: bin-level precision",
+        "text": "Know exactly where in the warehouse an item sits."
+      },
+      {
+        "title": "Coming: pick-to-pack flows",
+        "text": "Pick lists and transfer orders for larger operations."
+      }
+    ],
+    "items": [
+      {
+        "name": "Multi-warehouse stock & transfers",
+        "live": true
+      },
+      {
+        "name": "Bin locations",
+        "live": false
+      },
+      {
+        "name": "Pick lists",
+        "live": false
+      },
+      {
+        "name": "Transfer orders",
+        "live": false
+      },
+      {
+        "name": "Order fulfillment workflows",
+        "live": false
+      },
+      {
+        "name": "Packaging & shipment tracking",
+        "live": false
+      },
+      {
+        "name": "Backorders",
+        "live": false
+      },
+      {
+        "name": "Dropshipping",
+        "live": false
+      }
+    ],
+    "steps": [
+      "Today: manage stock across warehouses with transfers and adjustments",
+      "Next: assign bin locations within each warehouse",
+      "Next: generate pick lists for fulfillment"
+    ],
+    "faqs": [
+      {
+        "q": "Can I run more than one warehouse today?",
+        "a": "Yes — multi-warehouse stock levels and transfers are live now. Bin-level locations and pick lists are on the roadmap."
+      }
+    ],
+    "ctaTitle": "Want to know when Warehouse Management ships?",
+    "ctaPrimary": "Get notified"
+  }
+]

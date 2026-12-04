@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Sign up | InvenLogic</title>
+  <meta name="description" content="Set up your business on InvenLogic in under a minute.">
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="https://invenlogic.com/en/signup">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="signup" data-portal id="top">
+  <!--@include sprite-->
+  <main id="main" class="auth-wrap">
+    <!--@include auth-side-->
+    <section class="auth-main">
+      <div class="auth-top"><a class="link-arrow" href="/index.html"><svg style="transform:rotate(180deg)"><use href="#i-arrow"/></svg>Home</a><a class="lang-pill nav-login" href="/hi/signup.html" data-lang-switch hreflang="hi" lang="hi">हिंदी</a></div>
+      <form class="auth-card wide" id="signup-form" data-hero-in>
+        <h1 class="display display-md">Create your account</h1>
+        <p class="muted">Set up your business on InvenLogic in under a minute.</p>
+        <div class="form-grid">
+          <div class="field"><label for="su-company">Company name <span class="req">*</span></label><input class="input" id="su-company" autocomplete="organization" required></div>
+          <div class="field"><label for="su-name">Full name <span class="req">*</span></label><input class="input" id="su-name" autocomplete="name" required></div>
+          <div class="field full"><label for="su-email">Email <span class="req">*</span></label><input class="input" id="su-email" type="email" autocomplete="email" required></div>
+          <div class="field">
+            <label for="su-mobile">Mobile number <span class="req">*</span></label>
+            <div class="phone-wrap">
+              <select class="select" id="su-country" aria-label="Country code">
+                <option value="+91" selected>🇮🇳 +91</option><option value="+1">🇺🇸 +1</option><option value="+44">🇬🇧 +44</option><option value="+971">🇦🇪 +971</option><option value="+65">🇸🇬 +65</option>
+              </select>
+              <input class="input" id="su-mobile" type="tel" inputmode="numeric" autocomplete="tel-national" pattern="[0-9]{6,12}" required>
+            </div>
+          </div>
+          <div class="field"><label for="su-state">State <span class="req">*</span></label><input class="input" id="su-state" list="lf-state-list" autocomplete="address-level1" placeholder="Search for a state or UT…" required></div>
+          <div class="field"><label for="su-password">Password <span class="req">*</span></label><input class="input" id="su-password" type="password" autocomplete="new-password" minlength="8" required></div>
+          <div class="field"><label for="su-confirm">Confirm password <span class="req">*</span></label><input class="input" id="su-confirm" type="password" autocomplete="new-password" minlength="8" required></div>
+          <div class="full"><label class="consent"><input type="checkbox" id="su-terms"><span>I agree to the <a class="link-arrow" style="display:inline" href="/terms.html">Terms of Service</a> and <a class="link-arrow" style="display:inline" href="/privacy.html">Privacy Policy</a>. *</span></label></div>
+        </div>
+        <datalist id="lf-state-list"><option>Andhra Pradesh</option><option>Arunachal Pradesh</option><option>Assam</option><option>Bihar</option><option>Chhattisgarh</option><option>Goa</option><option>Gujarat</option><option>Haryana</option><option>Himachal Pradesh</option><option>Jharkhand</option><option>Karnataka</option><option>Kerala</option><option>Madhya Pradesh</option><option>Maharashtra</option><option>Manipur</option><option>Meghalaya</option><option>Mizoram</option><option>Nagaland</option><option>Odisha</option><option>Punjab</option><option>Rajasthan</option><option>Sikkim</option><option>Tamil Nadu</option><option>Telangana</option><option>Tripura</option><option>Uttar Pradesh</option><option>Uttarakhand</option><option>West Bengal</option><option>Andaman and Nicobar Islands</option><option>Chandigarh</option><option>Dadra and Nagar Haveli and Daman and Diu</option><option>Delhi</option><option>Jammu and Kashmir</option><option>Ladakh</option><option>Lakshadweep</option><option>Puducherry</option></datalist>
+        <p class="form-status" id="signup-status" role="status" hidden></p>
+        <button class="btn btn-primary btn-lg" type="submit" style="width:100%"><span class="btn-label"><span>Create account</span><span>Create account</span></span><svg class="arrow"><use href="#i-arrow"/></svg></button>
+        <p class="muted small" style="text-align:center">Already have an account? <a class="link-arrow" style="display:inline-flex" href="/login.html">Log in</a></p>
+      </form>
+    </section>
+  </main>
+</body>
+</html>

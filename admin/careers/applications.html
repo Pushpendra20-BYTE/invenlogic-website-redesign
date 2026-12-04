@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Applications · Admin | InvenLogic</title>
+  <meta name="robots" content="noindex, nofollow">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="admin" data-section="applications" data-admin id="top">
+  <!--@include sprite-->
+  <div class="dash-gate" id="admin-gate"><div class="spinner" aria-hidden="true"></div><p class="muted">Checking access…</p></div>
+  <div class="dash-layout admin-layout" id="admin-app" hidden>
+    
+<aside class="dash-side admin-side">
+  <a class="brand" href="/index.html"><img src="/brand/logo-mark.png" alt="" width="30" height="30"><span>Inven<b>Logic</b></span></a>
+  <span class="badge-live" style="align-self:flex-start">Admin</span>
+  <nav class="dash-nav admin-nav" aria-label="Admin">
+    <a href="/admin.html" data-section="leads"><svg><use href="#i-chart"/></svg>Dashboard</a>
+    <a href="/admin/visitor-intelligence.html" data-section="visitors"><svg><use href="#i-globe"/></svg>Visitor Intelligence</a>
+    <a href="/admin/users.html" data-section="users"><svg><use href="#i-users"/></svg>Users</a>
+    <a href="/admin/careers.html" data-section="careers" data-roles="owner,admin,hr" hidden><svg><use href="#i-rocket"/></svg>Careers</a>
+    <a href="/admin/careers/jobs.html" data-section="jobs" data-roles="owner,admin,hr" hidden class="sub"><svg><use href="#i-file"/></svg>Jobs</a>
+    <a href="/admin/careers/applications.html" data-section="applications" data-roles="owner,admin,hr" hidden class="sub"><svg><use href="#i-users"/></svg>Applications</a>
+    <a href="/admin/settings.html" data-section="settings" data-roles="owner" hidden><svg><use href="#i-settings"/></svg>Settings</a>
+  </nav>
+  <div class="dash-side-foot" style="flex-direction:column;align-items:stretch">
+    <small class="subtle" id="admin-user-email">—</small>
+    <button class="btn btn-ghost btn-sm" type="button" id="admin-logout">Log out</button>
+  </div>
+</aside>
+    <main id="main" class="dash-main">
+      <header class="dash-head">
+        <div><span class="eyebrow">Admin</span><h1 class="display display-md">Applications</h1></div>
+        <div class="notif-wrap" id="admin-notif-wrap">
+          <button class="icon-btn" type="button" id="admin-notif-trigger" aria-label="Notifications"><svg><use href="#i-bell"/></svg><i class="dot" id="admin-notif-dot" hidden></i></button>
+          <div class="notif-menu" id="admin-notif-list"></div>
+        </div>
+      </header>
+      <div class="empty-roles" id="admin-denied" hidden><h2 class="display-sm">You don't have access to this section.</h2></div>
+
+      <section class="card toolbar">
+        <input class="input" id="app-search" type="search" placeholder="Search candidate, email, phone or job…" aria-label="Search applications">
+        <select class="select" id="app-stage" aria-label="Stage"></select>
+        <select class="select" id="app-job" aria-label="Job"></select>
+        <button class="btn btn-ghost btn-sm" type="button" id="apps-reset" style="margin-left:auto">Reset</button>
+      </section>
+      <section class="card table-card">
+        <div id="apps-skeleton"><div class="spinner sm"></div></div>
+        <div class="table-wrap"><table class="table admin-table"><thead><tr><th>Candidate</th><th>Resume</th><th>Phone</th><th>Email</th><th>Applied</th><th>Experience</th><th>Stage</th><th>Actions</th></tr></thead><tbody id="apps-body"></tbody></table></div>
+        <p class="muted" id="apps-empty" hidden style="padding:24px;text-align:center">No applications match your filters.</p>
+        <div class="table-foot"><span></span><div class="row"><label class="small">Rows per page <select class="select sm" id="apps-rows"><option>25</option><option>50</option><option>100</option></select></label><button class="btn btn-ghost btn-sm" type="button" id="apps-prev">‹</button><span class="small" id="apps-page"></span><button class="btn btn-ghost btn-sm" type="button" id="apps-next">›</button><button class="btn btn-ghost btn-sm" type="button" id="apps-more" hidden>Load more</button></div></div>
+      </section>
+    </main>
+  </div>
+
+  <div class="overlay drawer-overlay" id="app-drawer" role="dialog" aria-modal="true" aria-label="Application">
+    <div class="drawer"><button class="icon-btn drawer-close" type="button" data-close="app-drawer" aria-label="Close"><svg><use href="#i-plus"/></svg></button><div id="app-drawer-content" class="drawer-body"></div></div>
+  </div>
+</body>
+</html>

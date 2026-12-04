@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en" class="no-js">
+<head>
+  <!--@include head-->
+  <title>Jobs · Admin | InvenLogic</title>
+  <meta name="robots" content="noindex, nofollow">
+  <script type="module" src="/src/js/main.js"></script>
+</head>
+<body data-page="admin" data-section="jobs" data-admin id="top">
+  <!--@include sprite-->
+  <div class="dash-gate" id="admin-gate"><div class="spinner" aria-hidden="true"></div><p class="muted">Checking access…</p></div>
+  <div class="dash-layout admin-layout" id="admin-app" hidden>
+    
+<aside class="dash-side admin-side">
+  <a class="brand" href="/index.html"><img src="/brand/logo-mark.png" alt="" width="30" height="30"><span>Inven<b>Logic</b></span></a>
+  <span class="badge-live" style="align-self:flex-start">Admin</span>
+  <nav class="dash-nav admin-nav" aria-label="Admin">
+    <a href="/admin.html" data-section="leads"><svg><use href="#i-chart"/></svg>Dashboard</a>
+    <a href="/admin/visitor-intelligence.html" data-section="visitors"><svg><use href="#i-globe"/></svg>Visitor Intelligence</a>
+    <a href="/admin/users.html" data-section="users"><svg><use href="#i-users"/></svg>Users</a>
+    <a href="/admin/careers.html" data-section="careers" data-roles="owner,admin,hr" hidden><svg><use href="#i-rocket"/></svg>Careers</a>
+    <a href="/admin/careers/jobs.html" data-section="jobs" data-roles="owner,admin,hr" hidden class="sub"><svg><use href="#i-file"/></svg>Jobs</a>
+    <a href="/admin/careers/applications.html" data-section="applications" data-roles="owner,admin,hr" hidden class="sub"><svg><use href="#i-users"/></svg>Applications</a>
+    <a href="/admin/settings.html" data-section="settings" data-roles="owner" hidden><svg><use href="#i-settings"/></svg>Settings</a>
+  </nav>
+  <div class="dash-side-foot" style="flex-direction:column;align-items:stretch">
+    <small class="subtle" id="admin-user-email">—</small>
+    <button class="btn btn-ghost btn-sm" type="button" id="admin-logout">Log out</button>
+  </div>
+</aside>
+    <main id="main" class="dash-main">
+      <header class="dash-head">
+        <div><span class="eyebrow">Admin</span><h1 class="display display-md">Jobs</h1></div>
+        <div class="notif-wrap" id="admin-notif-wrap">
+          <button class="icon-btn" type="button" id="admin-notif-trigger" aria-label="Notifications"><svg><use href="#i-bell"/></svg><i class="dot" id="admin-notif-dot" hidden></i></button>
+          <div class="notif-menu" id="admin-notif-list"></div>
+        </div>
+      </header>
+      <div class="empty-roles" id="admin-denied" hidden><h2 class="display-sm">You don't have access to this section.</h2></div>
+
+      <div class="row" style="justify-content:flex-end"><button class="btn btn-primary btn-sm" type="button" id="job-create-btn"><svg><use href="#i-plus"/></svg>Create Job</button></div>
+      <section class="card table-card">
+        <div id="jobs-skeleton"><div class="spinner sm"></div></div>
+        <div class="table-wrap"><table class="table admin-table"><thead><tr><th>Title</th><th>Department</th><th>Status</th><th>Created</th><th>Actions</th></tr></thead><tbody id="jobs-body"></tbody></table></div>
+        <p class="muted" id="jobs-empty" hidden style="padding:24px;text-align:center">No jobs yet — create the first one.</p>
+      </section>
+    </main>
+  </div>
+
+  <div class="overlay modal-overlay" id="job-modal" role="dialog" aria-modal="true" aria-label="Job">
+    <form class="modal card wide" id="job-form">
+      <input type="hidden" name="jobId">
+      <div class="row" style="justify-content:space-between"><h2 class="display-sm" id="job-modal-title">Create job</h2><button class="icon-btn" type="button" data-close="job-modal" aria-label="Close"><svg style="transform:rotate(45deg)"><use href="#i-plus"/></svg></button></div>
+      <div class="form-grid">
+        <div class="field full"><label>Title *</label><input class="input" name="title" required></div>
+        <div class="field"><label>Department</label><select class="select" name="departmentId" id="jf-department"></select></div>
+        <div class="field"><label>Employment type</label><select class="select" name="employmentType"><option>Full Time</option><option>Part Time</option><option>Internship</option><option>Contract</option></select></div>
+        <div class="field"><label>Experience min (yrs)</label><input class="input" type="number" min="0" name="experienceMin" value="0"></div>
+        <div class="field"><label>Experience max (yrs)</label><input class="input" type="number" min="0" name="experienceMax" value="2"></div>
+        <div class="field"><label>Location</label><input class="input" name="location" value="Indore, India"></div>
+        <div class="field"><label>Salary display</label><input class="input" name="salaryDisplay" placeholder="Not disclosed"></div>
+        <div class="field"><label>Illustration</label><select class="select" name="illustrationKey"><option>engineering</option><option>marketing</option><option>sales</option><option>design</option><option>hr</option><option>support</option></select></div>
+        <div class="field"><label>Status</label><select class="select" name="status"><option value="draft">Draft</option><option value="open">Open</option><option value="closed">Closed</option><option value="archived">Archived</option></select></div>
+        <div class="field full"><label>Skills (comma separated)</label><input class="input" name="skills"></div>
+        <div class="field full"><label>Description</label><textarea class="textarea" name="description" rows="3"></textarea></div>
+        <div class="field"><label>Responsibilities (one per line)</label><textarea class="textarea" name="responsibilities" rows="4"></textarea></div>
+        <div class="field"><label>Requirements (one per line)</label><textarea class="textarea" name="requirements" rows="4"></textarea></div>
+        <div class="field full"><label>Benefits (one per line)</label><textarea class="textarea" name="benefits" rows="3"></textarea></div>
+      </div>
+      <div class="row" style="justify-content:flex-end"><button class="btn btn-ghost btn-sm" type="button" data-close="job-modal">Cancel</button><button class="btn btn-primary btn-sm" type="submit">Save job</button></div>
+    </form>
+  </div>
+</body>
+</html>
